@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "sore throat, runny nose, cough, night sweats",
+  "note": "4 days of sore throat, runny nose, cough, night sweats, muscle pain, weakness. No fever now, but had some initially. No chest pain, but feels winded on exertion. Headaches, no vision problems, no nausea, vomiting, no rash, no joint pain. No other medical problems. FH: grandma with type 2 diabetes, great grandad with eczema. Lives alone, accountant, occasional cigars, occasional alcohol. Rest, fluids, paracetamol, ibuprofen. Follow up if not better next week. High fever, breathing difficulties, chest pain.",
+  "highlights": [
+    "4 days of sore throat, runny nose, cough, night sweats, muscle pain, weakness",
+    "No fever now, but had some initially",
+    "No chest pain, but feels winded on exertion",
+    "Headaches, no vision problems, no nausea, vomiting, no rash, no joint pain",
+    "Follow up if not better next week"
+  ]
+}
+```

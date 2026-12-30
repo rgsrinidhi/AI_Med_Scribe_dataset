@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "sore throat, runny nose, cough, night sweats",
+  "note": "40yo male, feeling unwell for 4 days. Started with sore throat, runny nose, now coughing. No fever now, but had some earlier. No chest pain, but feels winded on exertion. No headaches, nausea, vomiting, or rash. No difficulty urinating. Drinking more than usual, eating less. Occasional smoking, occasional alcohol. No allergies. FH: grandma with type 2 diabetes. Impression: viral upper respiratory tract infection or early flu. Plan: rest, fluids, paracetamol, ibuprofen. Follow up if not better in a week. Safety net: call if high fever, breathing difficulties, chest pain.",
+  "highlights": [
+    "Sore throat, runny nose, cough, night sweats",
+    "Viral upper respiratory tract infection or early flu",
+    "Rest, fluids, paracetamol, ibuprofen",
+    "Follow up if not better in a week",
+    "Safety net: call if high fever, breathing difficulties, chest pain"
+  ]
+}
+```

@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Sore throat, runny nose, cough, muscle pain, weakness",
+  "note": "Hx: 40 days unwell, sore throat, runny nose, dry cough, muscle pain, weakness. No fever now. PMH: otherwise fit and well. DH: paracetamol, ibuprofen. Allergies: none. FH: grandma type 2 diabetes, grandad eczema. SH: accountant, lives alone, occasional cigars, occasional alcohol. ICE: wants to know if he should take time off work. Imp: viral upper respiratory tract infection or early flu. Plan: rest, fluids, paracetamol, ibuprofen. Follow-up if not better in a week. Safety net: high fever, worsening breathing, chest pain.",
+  "highlights": [
+    "40 days unwell",
+    "sore throat, runny nose, dry cough",
+    "muscle pain, weakness",
+    "viral upper respiratory tract infection or early flu",
+    "follow-up in a week if not better"
+  ]
+}
+```

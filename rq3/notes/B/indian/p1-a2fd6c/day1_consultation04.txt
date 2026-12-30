@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Sore throat, runny nose, cough, muscle pain, weakness",
+  "note": "Hx: Sore throat, painful swallowing, runny nose, cough, night sweats, headaches, muscle pain. PMH: None. DH: Paracetamol, ibuprofen. Allergies: None. FH: Grandma with type 2 diabetes, granddad with eczema. SH: Accountant, lives alone, occasional cigars, occasional alcohol. ICE: Concerned about work. Imp: Viral upper respiratory tract infection. Plan: Rest, fluids, paracetamol, ibuprofen, follow-up if not better in a week.",
+  "highlights": [
+    "Viral upper respiratory tract infection",
+    "Rest, fluids, paracetamol, ibuprofen",
+    "Follow-up if not better in a week",
+    "High fever or labored breathing",
+    "Chest pain"
+  ]
+}
+```

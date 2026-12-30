@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "sore throat, runny nose, cough, night sweats",
+  "note": "4/7 sore throat, runny nose, dry cough, muscle pain, weakness, initial fever, now settled. No chest pain, but feels winded on exertion. Headaches, no nausea, vomiting, no rash, no joint pain. No other medical problems. FH: grandma with type 2 diabetes, great grandad with eczema. Lives alone, works as accountant, occasional cigars, occasional alcohol. ICE: wants to take a couple of days off work. Imp: viral illness, likely viral upper respiratory tract infection or early flu. Plan: take a day or two off work, stay hydrated, continue with paracetamol and ibuprofen. Follow up if not better next week or if high fever, breathing difficulties or chest pain.",
+  "highlights": [
+    "4/7 sore throat, runny nose, dry cough, muscle pain, weakness",
+    "initial fever, now settled",
+    "no chest pain, but feels winded on exertion",
+    "headaches, occasional cigars, occasional alcohol",
+    "take a day or two off work, stay hydrated, continue with paracetamol and ibuprofen"
+  ]
+}
+```

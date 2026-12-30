@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Sore throat, runny nose, cough, night sweats",
+  "note": "Hx: 4 days of sore throat, runny nose, dry cough, muscle pain, weakness, initial fever. No pain on swallowing, no abnormal spots in throat, clear nasal discharge, no ear pain, no headache, no nausea, no vomiting, no rash, no joint pain. PMH: grandma with type 2 diabetes. DH: paracetamol, ibuprofen. Allergies: none. FH: grandma with type 2 diabetes, great grandad with eczema. SH: accountant, lives alone, occasional cigars, occasional alcohol. ICE: wants to know if he should take time off work. Imp: viral upper respiratory tract infection or early flu. Plan: rest, fluids, paracetamol, ibuprofen, review in 1 week if not better, call if high fever, breathing difficulty, chest pain.",
+  "highlights": [
+    "4 days of sore throat, runny nose, dry cough, muscle pain, weakness",
+    "initial fever, now settled",
+    "viral upper respiratory tract infection or early flu",
+    "rest, fluids, paracetamol, ibuprofen",
+    "review in 1 week if not better, call if high fever, breathing difficulty, chest pain"
+  ]
+}
+```

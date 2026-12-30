@@ -1,0 +1,20 @@
+Write the clinical note for the consultation above, as the consulting doctor would record it.
+
+Return JSON with exactly these keys:
+{"presenting_complaint": "", "note": "", "highlights": []}
+
+presenting_complaint: the main problem in a few words, as the patient put it.
+note: the clinician's consultation note as plain text, in brief UK primary care shorthand (for example hx, sx, abdo, SOB, 3/7 for three days, 2/52 for two weeks, 6/12 for six months). Put each item on its own line, in this order:
+history of the presenting complaint, including relevant symptoms the patient denied
+PMH: past medical history
+DH: medications
+Allergies:
+FH: family history
+SH: occupation, home, smoking, alcohol
+ICE: ideas, concerns, expectations
+Imp: impression or likely diagnosis
+Plan: numbered actions, including follow-up and safety netting
+highlights: up to 5 short phrases from the note that matter most.
+
+Record only what was said. Leave out a heading if it was not discussed. Never invent findings, doses, vital signs or history.
+Output only valid JSON, with no other text.
