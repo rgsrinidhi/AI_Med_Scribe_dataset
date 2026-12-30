@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Lip swelling and difficulty breathing after prawn soup",
+  "note": "Hx: Lip swelling after prawn soup, started 30 mins after eating, now swelling is getting worse, feels like throat is closing up, chest feels tight, dizzy. PMH: Asthma, peanut allergy. DH: Salbutamol inhaler. Allergies: Peanut. FH: No. SH: No smoking, no alcohol. ICE: Concerned about swelling, difficulty breathing. Imp: Possible anaphylactic reaction. Plan: Call ambulance, give antihistamines if available, follow-up after hospital discharge.",
+  "highlights": [
+    "Lip swelling after prawn soup",
+    "Difficulty breathing",
+    "Possible anaphylactic reaction",
+    "Call ambulance",
+    "Give antihistamines if available"
+  ]
+}
+```

@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Lip swelling after prawn soup",
+  "note": "Hx: lip swelling after prawn soup (Laksas) at Fat Park. Swelling started in left corner, then right. Swelling in throat, chest tightness. No improvement after 30 mins. Past: lip swelling after curry, asthma, peanut allergy. No antihistamines. ICE: worried about swelling, difficulty breathing. Imp: suspected anaphylactic reaction. Plan: call ambulance, take antihistamines, follow-up.",
+  "highlights": [
+    "Lip swelling after prawn soup",
+    "Swelling in throat, chest tightness",
+    "Suspected anaphylactic reaction",
+    "Call ambulance",
+    "Take antihistamines"
+  ]
+}
+```
