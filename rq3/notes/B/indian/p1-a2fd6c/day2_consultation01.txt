@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Hearing loss",
+  "note": "Hx: Hearing loss, left ear, 6 weeks. Occasional tinnitus, left ear, dizziness, off balance. No pain, discharge, fever, itch. No wax removal. PMH: None. DH: None. Allergies: None. FH: None. SH: None. ICE: Concerned about hearing loss. Imp: Possible wax impaction, tinnitus. Plan: Book face-to-face appointment for ear check in 4-5 days.",
+  "highlights": [
+    "Hearing loss, left ear, 6 weeks",
+    "Occasional tinnitus, left ear",
+    "Dizziness, off balance",
+    "Possible wax impaction",
+    "Book face-to-face appointment for ear check"
+  ]
+}
+```

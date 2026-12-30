@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Hearing loss and tinnitus",
+  "note": "Hx: Gradual onset of hearing loss in left ear over 6 weeks. Occasional ringing in left ear, dizziness. No pain, discharge, fever, itch. No wax removal. PMH: None. DH: None. Allergies: None. FH: None. SH: None. ICE: Concerned about hearing loss. Imp: Possible ear blockage or tinnitus. Plan: Book face-to-face appointment for ear examination in 4-5 days. Send Tinnitus leaflet for patient to read. Safety net: Advise patient to book another appointment if symptoms worsen.",
+  "highlights": [
+    "Gradual onset of hearing loss in left ear over 6 weeks",
+    "Occasional ringing in left ear",
+    "Dizziness",
+    "No pain, discharge, fever, itch",
+    "Possible ear blockage or tinnitus"
+  ]
+}
+```

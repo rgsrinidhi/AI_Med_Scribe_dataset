@@ -1,0 +1,14 @@
+```json
+{
+  "presenting_complaint": "Hearing loss and tinnitus",
+  "note": "Hx: Hearing loss in left ear for 6 weeks, intermittent ringing in left ear, occasional dizziness. No pain, discharge, fever, itch. No wax removal. PMH: None. DH: None. Allergies: None. FH: None. SH: None. ICE: Concerned about hearing loss. Imp: Possible wax impaction or tinnitus. Plan: Book face-to-face appointment for ear check in 4-5 days. Advise patient to read tinnitus leaflet. Safety net: Book another appointment if issues arise.",
+  "highlights": [
+    "Hearing loss in left ear for 6 weeks",
+    "Intermittent ringing in left ear",
+    "Occasional dizziness",
+    "Possible wax impaction or tinnitus",
+    "Book face-to-face appointment for ear check",
+    "Advise patient to read tinnitus leaflet"
+  ]
+}
+```

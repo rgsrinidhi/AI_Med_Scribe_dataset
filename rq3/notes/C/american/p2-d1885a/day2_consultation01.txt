@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Hearing difficulty",
+  "note": "Hx: Hearing difficulty for 6 weeks, left ear only, with occasional ringing and dizziness. No pain, discharge, fever, itch. No wax removal. PMH: None. DH: None. Allergies: None. FH: None. SH: None. ICE: Concerned about hearing loss. Imp: Possible earwax blockage. Plan: Book face-to-face appointment in 4-5 days for GP to check ear. Safety net: Book another appointment if any issues between now and clinic appointment.",
+  "highlights": [
+    "Hearing difficulty for 6 weeks",
+    "Left ear only",
+    "Occasional ringing and dizziness",
+    "Possible earwax blockage",
+    "Book face-to-face appointment in 4-5 days"
+  ]
+}
+```
