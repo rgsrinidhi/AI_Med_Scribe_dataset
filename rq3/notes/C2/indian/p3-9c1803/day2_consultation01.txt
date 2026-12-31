@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Hearing difficulty, ringing, feeling slightly sick",
+  "note": "Hx: 6wk ringing, difficulty hearing, feeling slightly sick. PMH: previous hearing problem about a year ago. DH: none. Allergies: none. FH: none. SH: none. ICE: hearing difficulty, ringing, feeling slightly sick. Imp: none. Plan: none.\n\nTinnitus. Duration: unspecified. History: unspecified. DH: none. Allergies: none. FH: none. SH: none. ICE: unspecified. Imp: tinnitus. Plan: appointment in 4-5 days, check ears.\n\nDizziness. Duration: intermittent. History: no wax cleaning with cotton balls. DH: none. Allergies: none. FH: none. SH: none. ICE: dizziness, ringing in the ear. Imp: physical blockage in the ear. Plan: book in for a face-to-face appointment in one of the clinics.",
+  "highlights": [
+    "6-week hearing difficulty",
+    "Previous hearing problem",
+    "No medications or allergies",
+    "Dizziness with intermittent episodes",
+    "Physical blockage in the ear"
+  ]
+}
+```

@@ -1,0 +1,27 @@
+symptoms including denied ones: ringing, difficulty hearing, feeling slightly sick
+duration: 6 weeks
+history: previous hearing problem about a year ago
+medications: NONE
+allergies: NONE
+family and social history: NONE
+concerns: hearing difficulty, ringing, feeling slightly sick
+impression: NONE
+plan: NONE
+symptoms including denied ones: dizziness, no itchiness, no ringing in the ear, no nausea, no palpitation, no heart beating fast
+duration: intermittent
+history: no wax cleaning with cotton balls
+medications: none
+allergies: none
+family and social history: none
+concerns: dizziness, ringing in the ear
+impression: physical blockage in the ear
+plan: book in for a face-to-face appointment in one of the clinics
+Tinnitus
+Duration: unspecified
+History: unspecified
+Medications: unspecified
+Allergies: unspecified
+Family and social history: unspecified
+Concerns: unspecified
+Impression: tinnitus
+Plan: appointment in 4-5 days, check ears
