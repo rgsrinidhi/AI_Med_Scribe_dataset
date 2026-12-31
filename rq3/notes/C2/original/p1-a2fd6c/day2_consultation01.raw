@@ -1,0 +1,26 @@
+```json
+{
+  "presenting_complaint": "Tinnitus and dizziness",
+  "note": """
+  Hx: Tinnitus L ear, dizziness, no pain, no discharge, no fever, no itch, no chest pain, no palpitations, no fast heart rate.
+  PMH: None.
+  DH: None.
+  Allergies: None.
+  FH: None.
+  SH: None.
+  ICE: Concerned about tinnitus and dizziness.
+  Imp: Tinnitus and dizziness.
+  Plan: 1. Book appointment for face-to-face consultation in 4-5 days.
+  2. Advise to contact support team if any issues.
+  3. Advise to book another appointment if any issues.
+  4. Advise to speak to one of the doctors on video if any issues.
+  """,
+  "highlights": [
+    "Tinnitus and dizziness",
+    "Book appointment for face-to-face consultation",
+    "Contact support team if any issues",
+    "Book another appointment if any issues",
+    "Speak to one of the doctors on video if any issues"
+  ]
+}
+```

@@ -1,0 +1,26 @@
+```json
+{
+  "presenting_complaint": "Tinnitus and dizziness",
+  "note": """
+  Hx: Tinnitus L ear, dizziness, no pain, no discharge, no fever, no itch, no chest pain, no palpitations, no fast heart rate.
+  PMH: None.
+  DH: None.
+  Allergies: None.
+  FH: None.
+  SH: None.
+  ICE: Concerned about tinnitus, wants to exclude physical blockage.
+  Imp: Tinnitus, dizziness, likely benign paroxysmal positional vertigo (BPPV).
+  Plan: 1. Book face-to-face consultation in 4-5 days to exclude physical blockage.
+  2. Advise patient to ring support team if any issues.
+  3. Advise patient to book another appointment if any issues.
+  4. Advise patient to speak to one of the doctors on video if any issues.
+  """,
+  "highlights": [
+    "Tinnitus L ear",
+    "Dizziness",
+    "No pain, no discharge, no fever, no itch",
+    "Concerned about tinnitus",
+    "Book face-to-face consultation in 4-5 days"
+  ]
+}
+```

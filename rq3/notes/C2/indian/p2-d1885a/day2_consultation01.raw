@@ -1,0 +1,26 @@
+```json
+{
+  "presenting_complaint": "Dizziness and tinnitus",
+  "note": """
+  Hx: Dizziness, tinnitus L ear.
+  PMH: None.
+  DH: None.
+  Allergies: None.
+  FH: None.
+  SH: None.
+  ICE: Concerned about dizziness and tinnitus.
+  Imp: Tinnitus, mild dizziness.
+  Plan: 1. Book appointment for ear examination.
+  2. Advise patient to read about tinnitus.
+  3. Advise patient to contact support team if needed.
+  4. Advise patient to take care.
+  """,
+  "highlights": [
+    "Dizziness, tinnitus L ear",
+    "Book appointment for ear examination",
+    "Advise patient to read about tinnitus",
+    "Advise patient to contact support team if needed",
+    "Advise patient to take care"
+  ]
+}
+```

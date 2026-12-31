@@ -1,1 +1,1 @@
-{"consultation": "day2_consultation01", "pipeline": "C2", "version": "indian", "prompt": "p1-a2fd6c", "model": "mistralai/Voxtral-Mini-3B-2507", "revision": null, "cut_off": false, "valid_json": false, "seconds": 43}
+{"consultation": "day2_consultation01", "pipeline": "C2", "version": "indian", "prompt": "p1-a2fd6c", "model": "mistralai/Voxtral-Mini-3B-2507", "revision": null, "cut_off": false, "valid_json": true, "seconds": 43, "looped": false, "raw_valid": false}
