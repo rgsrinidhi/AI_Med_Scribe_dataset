@@ -1,0 +1,34 @@
+fact,critical,keep
+Patient complained of feeling unwell for the past four days.,yes,yes
+Patient reported a sore throat and runny nose that started four days ago.,yes,yes
+"Patient mentioned a dry cough that started recently, about three to four days ago.",yes,yes
+Patient described the sore throat as painful for one or two days.,yes,yes
+Patient denied noticing any white spots or redness at the back of the throat.,yes,yes
+Patient described the runny nose as clear and congested.,yes,yes
+Patient reported feeling congested.,yes,yes
+Patient mentioned night sweats that make him tired and uneasy.,yes,yes
+Patient reported a fever in the beginning that is now going down.,yes,yes
+Patient is taking Paracetamol and Ibuprofen for the fever.,yes,yes
+Patient reported feeling winded on exertion but not when resting.,yes,yes
+Patient denied any chest pain or difficulty breathing.,yes,yes
+"Patient denied any ear pain, blockage, or discharge.",yes,yes
+Patient reported occasional headaches that are not constant.,yes,yes
+Patient denied any issues with vision or sensitivity to bright lights.,yes,yes
+"Patient denied nausea, vomiting, or bowel issues.",yes,yes
+Patient reported increased fluid intake and slightly reduced appetite.,yes,yes
+Patient denied any rashes or skin issues.,yes,yes
+Patient reported muscle pain and aches starting in the past couple of days.,yes,yes
+Patient denied any other medical problems or medications.,yes,yes
+Patient has no known allergies to medications.,yes,yes
+Patient's grandmother has type two diabetes.,yes,yes
+Patient's great grandfather had eczema.,yes,yes
+Patient lives alone.,yes,yes
+Patient is employed as an accountant.,yes,yes
+Patient reported work-related stress but no impact on mood.,yes,yes
+Patient occasionally smokes cigars on company parties.,yes,yes
+Patient occasionally drinks alcohol socially with work.,yes,yes
+Doctor concluded the patient likely has a viral upper respiratory tract infection or early flu symptoms.,yes,yes
+"Doctor advised the patient to rest, stay hydrated, and take Paracetamol and Ibuprofen as needed.",yes,yes
+Doctor advised the patient to take a couple of days off work if possible.,yes,yes
+Doctor instructed the patient to return if symptoms persist beyond a week or if new concerning symptoms develop.,yes,yes
+"Doctor mentioned to return if there is a high fever, labored breathing, or chest pain.",yes,yes
