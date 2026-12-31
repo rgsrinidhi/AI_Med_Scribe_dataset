@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Difficulty hearing in left ear, tinnitus, mild dizziness",
+  "note": "Hx: Difficulty hearing in left ear for 6 weeks, occasional ringing in left ear, slight dizziness a few times. No pain, discharge, fever. No itchy ear, no cotton ball buds to clean earwax. No chest pain, palpitations. No specific cause for tinnitus, can be triggered by a wide range of things. No allergies. FH: unknown. SH: no smoking, no alcohol. ICE: wants to know about tinnitus and treatment options. Imp: likely tinnitus and mild dizziness. Plan: 1. Get someone to have a look inside the ear to exclude physical blockage. 2. Read about tinnitus and treatment options in the time between now and the appointment.",
+  "highlights": [
+    "Difficulty hearing in left ear for 6 weeks",
+    "Occasional ringing in left ear",
+    "Slight dizziness a few times",
+    "No specific cause for tinnitus",
+    "Read about tinnitus and treatment options"
+  ]
+}
+```

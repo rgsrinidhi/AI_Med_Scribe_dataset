@@ -1,0 +1,21 @@
+- The patient has difficulty hearing in the left ear.
+- The patient has ringing in the left ear.
+- The patient has felt slightly sick or dizzy.
+- The patient has not had pain from the ear.
+- The patient has not had discharge coming out of the ear.
+- The patient has not had fever.
+The patient has dizziness.
+The patient does not have an itchy ear.
+The patient does not use cotton balls to clean his ears.
+The doctor advised to get someone to have a look inside the ear to exclude simple things like wax.
+The doctor advised to book an appointment in one of the clinics.
+The patient has mild dizziness, not the kind of dizziness you get with nausea.
+The patient does not have any palpitation or heart beating fast.
+The patient has tinnitus.
+The patient does not have a specific cause for tinnitus.
+The patient can be triggered by a wide range of different things.
+The doctor advised the patient to read about tinnitus.
+The doctor advised the patient to book another appointment if there are any issues between now and the appointment.
+The doctor advised the patient to bear with him for five minutes.
+The doctor advised the patient to ring the support team.
+The doctor advised the patient to take care.

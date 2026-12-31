@@ -1,0 +1,22 @@
+The patient is Jack Smith, born on 31st October 1990.
+The patient has difficulty hearing in his left ear.
+The patient has ringing in his left ear.
+The patient has felt slightly sick or dizzy.
+The patient does not have pain from the ear.
+The patient does not have discharge coming out of the ear.
+The patient does not have fever.
+The patient does not have itchy ear.
+The patient has dizziness that is not severe, not accompanied by room spinning, but just a little bit off balance.
+The patient does not have chest pain, palpitations, or a fast heartbeat.
+The doctor advised booking an appointment for a face-to-face consultation in one of the clinics to have a look inside the ear to exclude a physical blockage.
+The doctor advised booking an appointment for a face-to-face consultation in one of the clinics to exclude a physical blockage.
+The doctor advised booking an appointment for a face-to-face consultation in one of the clinics to exclude a physical blockage
+The doctor is talking to the patient.
+The doctor is glad that the patient mentioned that tinnitus can be triggered by a wide range of different things.
+The doctor is going to paste a link for a leaflet about tinnitus in the notes for the appointment.
+The doctor is going to paste a link to that.
+The doctor is going to see the patient in about four or five days time.
+The doctor is going to leave the number in the notes for the appointment.
+The doctor advised the patient to ring the support team if there is any problem or any issues between now and when the clinic appointment is.
+The doctor advised the patient to book another appointment if there is any problem or any issues between now and when the clinic appointment is.
+The doctor advised the patient to speak to one of the doctors on the video if there is any problem or any issues between now and when the clinic appointment is.

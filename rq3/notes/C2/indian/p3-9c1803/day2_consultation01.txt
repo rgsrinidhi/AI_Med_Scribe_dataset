@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Left ear hearing difficulty, tinnitus, mild dizziness",
+  "note": "Hx: Left ear hearing difficulty, tinnitus, mild dizziness. No pain, discharge, fever. No itch, cotton balls. No palpitation, nausea. No specific cause for tinnitus. PMH: None. DH: None. Allergies: None. FH: None. SH: None. ICE: Worried about tinnitus. Imp: Tinnitus, mild dizziness. Plan: Book appointment, read about tinnitus, contact support team if needed, follow-up in 2 weeks.",
+  "highlights": [
+    "Left ear hearing difficulty",
+    "Tinnitus",
+    "Mild dizziness",
+    "No specific cause for tinnitus",
+    "Book appointment and follow-up in 2 weeks"
+  ]
+}
+```
