@@ -1,0 +1,60 @@
+symptoms including denied ones: lip swelling
+duration: after eating prawn soup
+history: eating prawn soup
+medications: NONE
+allergies: NONE
+family and social history: NONE
+concerns: feeling a little weird
+impression: NONE
+plan: NONE
+swelling on upper lip
+swelling on lips
+breathing difficulty
+chest tightness
+lip swelling in past
+NONE
+symptoms including denied ones: difficulty breathing, swollen up, felt really bad
+duration: next morning
+history: asthma, peanut allergy
+medications: salbutamol inhalers
+allergies: peanut allergy
+family and social history: out with friends, went to a late night Chinese place
+concerns: what it was I had, it was like a curry or something
+impression: NONE
+plan: NONE
+swelling
+dizzy
+anaphylactic reaction
+history of anaphylactic reaction
+antihistamines
+alone
+Symptoms:
+- Suspected anaphylactic reaction
+- Denied symptoms: None mentioned
+
+Duration:
+- Immediate
+
+History:
+- None mentioned
+
+Medications:
+- Antihistamines
+
+Allergies:
+- None mentioned
+
+Family and social history:
+- None mentioned
+
+Concerns:
+- None mentioned
+
+Impression:
+- Suspected anaphylactic reaction
+
+Plan:
+- Take antihistamines
+- Call 999
+- Go to hospital
+- Give a ring back after hospital visit

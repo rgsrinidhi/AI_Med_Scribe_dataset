@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Anaphylaxis",
+  "note": "Sx: lip swelling, tongue swelling, tongue numbness, tongue tingling, tongue burning, tongue pain, tongue itching, tongue tightness, tongue fullness, tongue heaviness, tongue weakness, difficulty breathing, chest feels a little difficult. PMH: asthma, peanut allergy, history of anaphylaxis. DH: salbutamol inhalers, antihistamines. Allergies: peanut. FH: none. SH: none. ICE: need to sort out injections. Imp: suspected anaphylactic reaction. Plan: 1. Take antihistamines. 2. Call 999. 3. Take care.",
+  "highlights": [
+    "Sx: lip swelling, tongue swelling, difficulty breathing",
+    "PMH: asthma, peanut allergy, history of anaphylaxis",
+    "DH: salbutamol inhalers, antihistamines",
+    "ICE: need to sort out injections",
+    "Imp: suspected anaphylactic reaction"
+  ]
+}
+```

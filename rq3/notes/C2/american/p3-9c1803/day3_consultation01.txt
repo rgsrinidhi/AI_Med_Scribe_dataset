@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Anaphylactic reaction",
+  "note": "Sx: lip swelling, swelling in throat, breathing difficulty, chest tightness. Denied: none. PMH: history of severe allergic reaction, anaphylaxis. DH: antihistamines. Allergies: peanut allergy. FH: none. SH: none. ICE: need to sort out injections and things like that after hospital visit. Imp: suspected anaphylactic reaction. Plan: 1. Review antihistamines. 2. Follow-up in 1 week.",
+  "highlights": [
+    "Sx: lip swelling, breathing difficulty, chest tightness",
+    "PMH: history of severe allergic reaction, anaphylaxis",
+    "DH: antihistamines",
+    "ICE: need to sort out injections and things like that after hospital visit",
+    "Plan: review antihistamines, follow-up in 1 week"
+  ]
+}
+```

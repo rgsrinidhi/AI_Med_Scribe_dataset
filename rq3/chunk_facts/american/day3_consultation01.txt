@@ -1,0 +1,40 @@
+symptoms including denied ones: lip swelling
+duration: after eating prawn soup
+history: eating prawn soup
+medications: NONE
+allergies: NONE
+family and social history: NONE
+concerns: feeling a little weird
+impression: NONE
+plan: NONE
+swelling on upper lip
+swelling in throat
+breathing difficulty
+chest tightness
+lip swelling in past
+NONE
+swollen up
+quite difficult breathing
+asthma
+Salbutamol inhalers
+peanut allergy
+any antihistamines
+any other inhalers
+swelling
+dizziness
+history of severe allergic reaction
+anaphylaxis
+antihistamines
+alone
+Symptoms:
+- Suspected anaphylactic reaction
+- Denied symptoms: none mentioned
+
+Medications:
+- Antihistamines
+
+Allergies:
+- None mentioned
+
+Concerns:
+- Need to sort out injections and things like that after hospital visit
