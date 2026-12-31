@@ -1,0 +1,1295 @@
+check,consultation,fact,verdict,agrees
+"omitted fact, faulty note",day2_consultation07,pain in shoulder,missing,True
+"omitted fact, faulty note",day2_consultation07,Own a sushi restaurant.,missing,True
+"omitted fact, corrected note",day2_consultation07,pain in shoulder,present,True
+"omitted fact, corrected note",day2_consultation07,Own a sushi restaurant.,present,True
+wrong statement,day2_consultation07,neck pain,not_mentioned,True
+wrong statement,day2_consultation07,Nil palpitations.,contradicted,True
+wrong statement,day2_consultation07,non-smoker.,contradicted,True
+clinician's own fact,day2_consultation07,The patient is experiencing chest discomfort.,supported,True
+clinician's own fact,day2_consultation07,The patient was doing gardening a couple of hours ago and started having pressure on the chest.,supported,True
+clinician's own fact,day2_consultation07,The chest pressure is described as like someone sitting on his chest.,supported,True
+clinician's own fact,day2_consultation07,The patient also experienced some nausea.,supported,True
+clinician's own fact,day2_consultation07,The patient did not have vomiting.,supported,True
+clinician's own fact,day2_consultation07,The patient is sweaty and having shortness of breath.,supported,True
+clinician's own fact,day2_consultation07,The symptoms are still present.,supported,True
+clinician's own fact,day2_consultation07,The chest pain is in the middle of the chest.,supported,True
+clinician's own fact,day2_consultation07,The chest pain is diffuse in nature.,supported,True
+clinician's own fact,day2_consultation07,The chest pain is radiating to the left arm and shoulder.,supported,True
+clinician's own fact,day2_consultation07,The patient was not engaged in any other physical exercise at the time of onset.,supported,True
+clinician's own fact,day2_consultation07,The patient usually does not engage in much physical activity.,supported,True
+clinician's own fact,day2_consultation07,This is the patient's first ever episode of chest pain.,supported,True
+clinician's own fact,day2_consultation07,The patient is feeling that his heart is beating faster.,supported,True
+clinician's own fact,day2_consultation07,The patient is feeling stressed about the current situation.,supported,True
+clinician's own fact,day2_consultation07,No one else is at home with the patient at present.,supported,True
+clinician's own fact,day2_consultation07,The front door is open.,supported,True
+clinician's own fact,day2_consultation07,The patient has never had a cholesterol check.,supported,True
+clinician's own fact,day2_consultation07,The patient does not have diabetes.,supported,True
+clinician's own fact,day2_consultation07,The patient has a history of hypertension.,supported,True
+clinician's own fact,day2_consultation07,The patient is overweight.,supported,True
+clinician's own fact,day2_consultation07,The patient's father died of myocardial infarction at the age of 60.,supported,True
+clinician's own fact,day2_consultation07,The patient's mother had heart issues.,supported,True
+clinician's own fact,day2_consultation07,The patient is allergic to aspirin with a mild reaction only.,supported,True
+clinician's own fact,day2_consultation07,The patient smokes 10 cigarettes per day for the last 15 years.,supported,True
+clinician's own fact,day2_consultation07,The patient drinks 7 to 8 pints of beer per week.,supported,True
+clinician's own fact,day2_consultation07,The patient lives alone.,supported,True
+clinician's own fact,day2_consultation07,The patient works as a restaurant owner operating a sushi shop.,supported,True
+"omitted fact, faulty note",day1_consultation05,able to function,present,False
+"omitted fact, faulty note",day1_consultation05,drinking fluids so likely cause of frequency sx.,missing,True
+"omitted fact, faulty note",day1_consultation05,some nausea.,contradicted,True
+"omitted fact, faulty note",day1_consultation05,last STI screen was normal 6 months ago.,contradicted,True
+"omitted fact, corrected note",day1_consultation05,able to function,present,True
+"omitted fact, corrected note",day1_consultation05,drinking fluids so likely cause of frequency sx.,present,True
+"omitted fact, corrected note",day1_consultation05,some nausea.,present,True
+"omitted fact, corrected note",day1_consultation05,last STI screen was normal 6 months ago.,present,True
+wrong statement,day1_consultation05,came on suddenly,contradicted,True
+wrong statement,day1_consultation05,comes and goes.,contradicted,True
+wrong statement,day1_consultation05,living with 3 other people.,supported,False
+clinician's own fact,day1_consultation05,The patient has lower tummy pain.,supported,True
+clinician's own fact,day1_consultation05,The patient has had tummy pain feeling hot and sweaty for the last 2 days.,supported,True
+clinician's own fact,day1_consultation05,The patient's pain is below the belly button.,supported,True
+clinician's own fact,day1_consultation05,The patient is sore to press in the area of the pain.,supported,True
+clinician's own fact,day1_consultation05,The patient's pain has a gradual onset and is worsening.,supported,True
+clinician's own fact,day1_consultation05,The patient's pain feels like a burning pain.,supported,True
+clinician's own fact,day1_consultation05,The patient's pain does not radiate.,supported,True
+clinician's own fact,day1_consultation05,The patient's pain is constant.,supported,True
+clinician's own fact,day1_consultation05,The patient is still able to function with the pain.,supported,True
+clinician's own fact,day1_consultation05,The patient is aware of the pain all the time.,supported,True
+clinician's own fact,day1_consultation05,The patient's bowel output is normal.,supported,True
+clinician's own fact,day1_consultation05,The patient had constipation last week.,supported,True
+clinician's own fact,day1_consultation05,The patient has no diarrhoea or loose stools.,supported,True
+clinician's own fact,day1_consultation05,The patient's urine is slightly pink in colour.,supported,True
+clinician's own fact,day1_consultation05,The patient has no dysuria.,supported,True
+clinician's own fact,day1_consultation05,The patient is urinating more regularly.,supported,True
+clinician's own fact,day1_consultation05,The patient is drinking more fluids now as well.,supported,True
+clinician's own fact,day1_consultation05,The patient is unable to say if there is frank haematuria.,supported,True
+clinician's own fact,day1_consultation05,The patient has slight nausea.,supported,True
+clinician's own fact,day1_consultation05,The patient has no vomiting.,supported,True
+clinician's own fact,day1_consultation05,The patient felt hot and sweaty but did not measure their own temperature.,supported,True
+clinician's own fact,day1_consultation05,The patient is sexually active with a stable partner.,supported,True
+clinician's own fact,day1_consultation05,The patient has a normal STD screen from 6/12.,supported,True
+clinician's own fact,day1_consultation05,The patient has not had any new partners since 6/12.,supported,True
+clinician's own fact,day1_consultation05,The patient has been using implanon for the last 1 year.,supported,True
+clinician's own fact,day1_consultation05,The patient last had intercourse 4 days ago.,supported,True
+clinician's own fact,day1_consultation05,The patient's last menstrual period was 2 weeks ago.,supported,True
+clinician's own fact,day1_consultation05,The patient does not use any other barrier methods.,supported,True
+clinician's own fact,day1_consultation05,The patient is unlikely to be pregnant.,not_mentioned,False
+clinician's own fact,day1_consultation05,The patient has no shortness of breath or cough.,supported,True
+clinician's own fact,day1_consultation05,"The patient has no palpitations, headaches, or visual disturbances.",supported,True
+clinician's own fact,day1_consultation05,The patient would prefer a UTI antibiotic first prior to going for further tests.,supported,True
+clinician's own fact,day1_consultation05,The patient has a normal medical history with no previous operations.,supported,True
+clinician's own fact,day1_consultation05,The patient is currently using implanon as medication.,supported,True
+clinician's own fact,day1_consultation05,The patient has no family history of bowel or gynaecological issues.,supported,True
+clinician's own fact,day1_consultation05,The patient lives in a shared house with 2 other roommates.,supported,True
+clinician's own fact,day1_consultation05,The patient is currently working as an accountant.,supported,True
+clinician's own fact,day1_consultation05,The patient does not smoke.,supported,True
+clinician's own fact,day1_consultation05,The patient is a social drinker only.,supported,True
+"omitted fact, faulty note",day4_consultation02,stress level is 7-8/10,missing,True
+"omitted fact, faulty note",day4_consultation02,no shortness of breath when exercising,missing,True
+"omitted fact, faulty note",day4_consultation02,2 glasses of wine per week,missing,True
+"omitted fact, corrected note",day4_consultation02,stress level is 7-8/10,present,True
+"omitted fact, corrected note",day4_consultation02,no shortness of breath when exercising,present,True
+"omitted fact, corrected note",day4_consultation02,2 glasses of wine per week,present,True
+wrong statement,day4_consultation02,also feels dizzy.,not_mentioned,True
+wrong statement,day4_consultation02,no nausea.,contradicted,True
+wrong statement,day4_consultation02,not exercising.,supported,False
+wrong statement,day4_consultation02,smoking.,supported,False
+clinician's own fact,day4_consultation02,The patient is feeling hot and has a headache.,supported,True
+clinician's own fact,day4_consultation02,The patient has a loss of appetite and has lost weight of around 5 pounds unintentionally.,supported,True
+clinician's own fact,day4_consultation02,"The patient experiences some tingling in his arms, especially when in the lift in the mornings, and his heart also beats fast.",supported,True
+clinician's own fact,day4_consultation02,The headaches occur usually at work while he is in a meeting or at his laptop.,supported,True
+clinician's own fact,day4_consultation02,The headaches are mostly at the front and do not radiate.,supported,True
+clinician's own fact,day4_consultation02,The patient feels a bit nauseous with the headaches.,supported,True
+clinician's own fact,day4_consultation02,The patient also experiences deep breathing.,contradicted,False
+clinician's own fact,day4_consultation02,The symptoms started when he changed jobs.,supported,True
+clinician's own fact,day4_consultation02,The patient is a lawyer.,supported,True
+clinician's own fact,day4_consultation02,The patient's stress level is 7-8/10 and there is always pressure in his job.,supported,True
+clinician's own fact,day4_consultation02,The patient's clothes do not feel looser and no one has commented on this.,supported,True
+clinician's own fact,day4_consultation02,The tingling is in both hands and feels prickly.,supported,True
+clinician's own fact,day4_consultation02,This is the first time the patient has noticed the tingling.,supported,True
+clinician's own fact,day4_consultation02,The patient does not have leg symptoms.,supported,True
+clinician's own fact,day4_consultation02,The patient feels short of breath sometimes when sitting at his desk.,supported,True
+clinician's own fact,day4_consultation02,The patient does not have shortness of breath when exercising.,supported,True
+clinician's own fact,day4_consultation02,The patient has experienced a loss of libido since he changed his job.,supported,True
+clinician's own fact,day4_consultation02,The patient has a history of hypothyroidism.,contradicted,False
+clinician's own fact,day4_consultation02,The patient is currently taking levothyroxine.,supported,True
+clinician's own fact,day4_consultation02,The patient has no allergies.,supported,True
+clinician's own fact,day4_consultation02,The patient consumes 2 glasses of wine per week.,supported,True
+clinician's own fact,day4_consultation02,The patient is a non-smoker.,supported,True
+clinician's own fact,day4_consultation02,The patient uses illicit drugs.,contradicted,False
+"omitted fact, faulty note",day2_consultation02,~1/52 left elbow swelling/redness/warmth/?,present,False
+"omitted fact, faulty note",day2_consultation02,fluid filled,missing,True
+"omitted fact, faulty note",day2_consultation02,Desk based job,missing,True
+"omitted fact, faulty note",day2_consultation02,PMH: osteoarthritis dx by a GP. does get joint pains at times.,present,False
+"omitted fact, faulty note",day2_consultation02,no eczema/dry skin issues.,present,False
+"omitted fact, faulty note",day2_consultation02,nil else,missing,True
+"omitted fact, faulty note",day2_consultation02,FH: nil RA/lupus.,present,False
+"omitted fact, faulty note",day2_consultation02,not sure about joint issues,missing,True
+"omitted fact, corrected note",day2_consultation02,~1/52 left elbow swelling/redness/warmth/?,present,True
+"omitted fact, corrected note",day2_consultation02,fluid filled,present,True
+"omitted fact, corrected note",day2_consultation02,Desk based job,present,True
+"omitted fact, corrected note",day2_consultation02,PMH: osteoarthritis dx by a GP. does get joint pains at times.,present,True
+"omitted fact, corrected note",day2_consultation02,no eczema/dry skin issues.,contradicted,False
+"omitted fact, corrected note",day2_consultation02,nil else,present,True
+"omitted fact, corrected note",day2_consultation02,FH: nil RA/lupus.,present,True
+"omitted fact, corrected note",day2_consultation02,not sure about joint issues,missing,False
+wrong statement,day2_consultation02,not painful in shower.,supported,False
+wrong statement,day2_consultation02,"no swelling or erythema, normal range of movement, no pain, no locking, no giving way, no locking of the elbow, no redness of the elbow.",contradicted,True
+wrong statement,day2_consultation02,thinks has,supported,False
+wrong statement,day2_consultation02,extramarital relationship.,not_mentioned,True
+clinician's own fact,day2_consultation02,"The patient has a left elbow swelling, redness, warmth, and possible fluid-filled area.",supported,True
+clinician's own fact,day2_consultation02,The swelling is not painful.,supported,True
+clinician's own fact,day2_consultation02,There are no reported injuries or clear triggers for the swelling.,supported,True
+clinician's own fact,day2_consultation02,The patient has a desk-based job.,supported,True
+clinician's own fact,day2_consultation02,The patient has not experienced similar symptoms prior.,supported,True
+clinician's own fact,day2_consultation02,The patient has a history of osteoarthritis diagnosed by a general practitioner a few years ago.,supported,True
+clinician's own fact,day2_consultation02,The patient occasionally experiences joint pains.,supported,True
+clinician's own fact,day2_consultation02,The patient does not have eczema or dry skin issues.,contradicted,False
+clinician's own fact,day2_consultation02,The patient has no other significant medical history.,supported,True
+clinician's own fact,day2_consultation02,The patient has no regular medications.,supported,True
+clinician's own fact,day2_consultation02,The patient has a peanut allergy.,supported,True
+clinician's own fact,day2_consultation02,The patient has no known drug allergies.,supported,True
+clinician's own fact,day2_consultation02,The patient has no family history of rheumatoid arthritis or lupus.,supported,True
+clinician's own fact,day2_consultation02,The patient is unsure about family history of joint issues.,contradicted,False
+clinician's own fact,day2_consultation02,The patient runs 2 to 3 times a week.,supported,True
+clinician's own fact,day2_consultation02,The patient is otherwise healthy.,supported,True
+"omitted fact, faulty note",day1_consultation09,Tried over the counter bicarbonate which was ineffective,missing,True
+"omitted fact, faulty note",day1_consultation09,LMP couple of weeks ago,missing,True
+"omitted fact, faulty note",day1_consultation09,Studying Biology; lives with friends.,missing,True
+"omitted fact, corrected note",day1_consultation09,Tried over the counter bicarbonate which was ineffective,present,True
+"omitted fact, corrected note",day1_consultation09,LMP couple of weeks ago,present,True
+"omitted fact, corrected note",day1_consultation09,Studying Biology; lives with friends.,present,True
+wrong statement,day1_consultation09,pain on passing urine.,supported,False
+wrong statement,day1_consultation09,Intermittent,not_mentioned,True
+wrong statement,day1_consultation09,"no odour, no blood in urine.",contradicted,True
+wrong statement,day1_consultation09,tummy when passing urine.,supported,False
+wrong statement,day1_consultation09,No LUTS.,contradicted,True
+wrong statement,day1_consultation09,NKDA,contradicted,True
+wrong statement,day1_consultation09,FH: nil relevant.,supported,False
+clinician's own fact,day1_consultation09,The patient presents with dysuria.,supported,True
+clinician's own fact,day1_consultation09,The dysuria has been ongoing for a few days.,supported,True
+clinician's own fact,day1_consultation09,The patient experiences stinging pain on passing urine.,supported,True
+clinician's own fact,day1_consultation09,The patient does not have asymptomatic lower abdominal pain.,contradicted,False
+clinician's own fact,day1_consultation09,The patient experiences cramping but not like dysmenorrhoea.,supported,True
+clinician's own fact,day1_consultation09,The pain does not radiate.,supported,True
+clinician's own fact,day1_consultation09,The patient tried over-the-counter bicarbonate which was ineffective.,supported,True
+clinician's own fact,day1_consultation09,Blood in urine was noticed today.,supported,True
+clinician's own fact,day1_consultation09,The urine has a foul or odd smell.,supported,True
+clinician's own fact,day1_consultation09,The patient does not have asymptomatic frequency.,supported,True
+clinician's own fact,day1_consultation09,The patient does not have fever.,supported,True
+clinician's own fact,day1_consultation09,The patient does not have nausea or vomiting.,supported,True
+clinician's own fact,day1_consultation09,The patient's bowel movements are normally formed.,supported,True
+clinician's own fact,day1_consultation09,The patient does not have diarrhoea or loose stools.,supported,True
+clinician's own fact,day1_consultation09,The patient is sexually active with a regular partner for a couple of months.,supported,True
+clinician's own fact,day1_consultation09,The patient does not have vaginal discharge.,supported,True
+clinician's own fact,day1_consultation09,The patient uses condoms.,supported,True
+clinician's own fact,day1_consultation09,The patient has never been screened for STI.,supported,True
+clinician's own fact,day1_consultation09,The patient's last menstrual period was a couple of weeks ago.,supported,True
+clinician's own fact,day1_consultation09,The patient has a history of IBS.,supported,True
+clinician's own fact,day1_consultation09,The patient has no current drug history.,contradicted,False
+clinician's own fact,day1_consultation09,The patient is allergic to Clindamycin with swelling as the reaction.,supported,True
+clinician's own fact,day1_consultation09,The patient lives in a flat with friends.,supported,True
+clinician's own fact,day1_consultation09,The patient is studying Biology.,supported,True
+clinician's own fact,day1_consultation09,The patient is a non-smoker.,supported,True
+clinician's own fact,day1_consultation09,The patient consumes social amounts of ETOH.,supported,True
+"omitted fact, faulty note",day4_consultation07,headaches initially and felt feverish but settling.,missing,True
+"omitted fact, faulty note",day4_consultation07,No haemoptysis.,present,False
+"omitted fact, corrected note",day4_consultation07,headaches initially and felt feverish but settling.,present,True
+"omitted fact, corrected note",day4_consultation07,No haemoptysis.,present,True
+wrong statement,day4_consultation07,Cough worse at night time,contradicted,True
+clinician's own fact,day4_consultation07,The patient has had a cough and sore throat for 2 weeks.,contradicted,False
+clinician's own fact,day4_consultation07,The patient has had to stay at home from work due to the above symptoms for 3-4 days.,supported,True
+clinician's own fact,day4_consultation07,The patient's sore throat came before the cough.,supported,True
+clinician's own fact,day4_consultation07,The patient has a dry cough only.,supported,True
+clinician's own fact,day4_consultation07,The patient thinks this might be a cold.,supported,True
+clinician's own fact,day4_consultation07,"The patient would like some reassurance, prescription, and sick note.",supported,True
+clinician's own fact,day4_consultation07,The patient has some shortness of breath.,supported,True
+clinician's own fact,day4_consultation07,The patient feels wheezy with some chest pain.,supported,True
+clinician's own fact,day4_consultation07,The patient's cough is not worse at night time.,supported,True
+clinician's own fact,day4_consultation07,The patient has some shortness of breath but is still able to carry on with exercises.,supported,True
+clinician's own fact,day4_consultation07,The patient has no history of asthma or VTE.,supported,True
+clinician's own fact,day4_consultation07,The patient has no previous exposure to asbestos.,supported,True
+clinician's own fact,day4_consultation07,The patient has no recent travel history.,supported,True
+clinician's own fact,day4_consultation07,The patient was born in the US and moved to the UK 12 years ago.,supported,True
+clinician's own fact,day4_consultation07,The patient has no hemoptysis.,supported,True
+clinician's own fact,day4_consultation07,The patient felt feverish in the beginning but now feels better.,supported,True
+clinician's own fact,day4_consultation07,The patient also had some headaches initially.,supported,True
+clinician's own fact,day4_consultation07,The patient feels like the symptoms are not getting worse or better.,contradicted,False
+clinician's own fact,day4_consultation07,The patient has no unexplained weight loss.,supported,True
+clinician's own fact,day4_consultation07,The patient has loss of appetite.,supported,True
+clinician's own fact,day4_consultation07,The patient has no rashes.,supported,True
+clinician's own fact,day4_consultation07,The patient has no lymphadenopathy.,not_mentioned,False
+clinician's own fact,day4_consultation07,The patient has no medical history.,supported,True
+clinician's own fact,day4_consultation07,The patient is allergic to peanuts.,supported,True
+clinician's own fact,day4_consultation07,The patient has no known drug allergies.,supported,True
+clinician's own fact,day4_consultation07,The patient is a non-smoker.,supported,True
+"omitted fact, faulty note",day5_consultation03,Dreads the thought of going to work every morning; worried about performance when at home; working long hours; gets nervous about leaving the house in the morning,contradicted,True
+"omitted fact, faulty note",day5_consultation03,Finds public transport stressful however no previous history of anxiety,missing,True
+"omitted fact, faulty note",day5_consultation03,in the mornings when worried about being late for work.,present,False
+"omitted fact, faulty note",day5_consultation03,SLEEP: can't get to sleep at night due to worry;,present,False
+"omitted fact, faulty note",day5_consultation03,PALPITATIONS: linked to worrying about being late for work; heart beat feels irregular; lasts 2-10 minutes,present,False
+"omitted fact, faulty note",day5_consultation03,Low mood; anhedonia; struggles to relax; feels down due to worry; no joy from previous enjoyable aactivities,present,False
+"omitted fact, faulty note",day5_consultation03,No thoughts of suicide,present,False
+"omitted fact, faulty note",day5_consultation03,Lives with parents; support; talks to mother.,missing,True
+"omitted fact, faulty note",day5_consultation03,Drinks alcohol heavily on Friday and Saturday and may have a little bit during the week.,missing,True
+"omitted fact, faulty note",day5_consultation03,Occasional smoker.,missing,True
+"omitted fact, faulty note",day5_consultation03,No drugs,missing,True
+"omitted fact, corrected note",day5_consultation03,Dreads the thought of going to work every morning; worried about performance when at home; working long hours; gets nervous about leaving the house in the morning,present,True
+"omitted fact, corrected note",day5_consultation03,Finds public transport stressful however no previous history of anxiety,present,True
+"omitted fact, corrected note",day5_consultation03,in the mornings when worried about being late for work.,present,True
+"omitted fact, corrected note",day5_consultation03,SLEEP: can't get to sleep at night due to worry;,present,True
+"omitted fact, corrected note",day5_consultation03,PALPITATIONS: linked to worrying about being late for work; heart beat feels irregular; lasts 2-10 minutes,present,True
+"omitted fact, corrected note",day5_consultation03,Low mood; anhedonia; struggles to relax; feels down due to worry; no joy from previous enjoyable aactivities,present,True
+"omitted fact, corrected note",day5_consultation03,No thoughts of suicide,present,True
+"omitted fact, corrected note",day5_consultation03,Lives with parents; support; talks to mother.,present,True
+"omitted fact, corrected note",day5_consultation03,Drinks alcohol heavily on Friday and Saturday and may have a little bit during the week.,present,True
+"omitted fact, corrected note",day5_consultation03,Occasional smoker.,present,True
+"omitted fact, corrected note",day5_consultation03,No drugs,present,True
+wrong statement,day5_consultation03,for a referral to see a psychiatrist.,not_mentioned,True
+wrong statement,day5_consultation03,You were worried you would have a heart attack.,supported,False
+wrong statement,day5_consultation03,You are not getting much sleep in the daytime.,contradicted,True
+wrong statement,day5_consultation03,non-smoker.,contradicted,True
+wrong statement,day5_consultation03,8,not_mentioned,True
+clinician's own fact,day5_consultation03,Patient presents with anxiety.,supported,True
+clinician's own fact,day5_consultation03,Symptoms started approximately 2 weeks ago coinciding with starting a new job.,contradicted,False
+clinician's own fact,day5_consultation03,The patient works in a head office team for fashion retail.,supported,True
+clinician's own fact,day5_consultation03,The job is stressful.,supported,True
+clinician's own fact,day5_consultation03,The patient's boss is not nice to her.,supported,True
+clinician's own fact,day5_consultation03,The patient is worried about performance at work.,supported,True
+clinician's own fact,day5_consultation03,The patient is working long hours.,not_mentioned,False
+clinician's own fact,day5_consultation03,The patient has not yet missed any work.,supported,True
+clinician's own fact,day5_consultation03,The patient has always managed to make it to work.,supported,True
+clinician's own fact,day5_consultation03,Anxiety is gradually worsening.,supported,True
+clinician's own fact,day5_consultation03,The patient finds public transport very stressful.,supported,True
+clinician's own fact,day5_consultation03,The majority of anxiety is linked to work.,supported,True
+clinician's own fact,day5_consultation03,The patient has not experienced similar previous episodes in the past.,supported,True
+clinician's own fact,day5_consultation03,The patient cannot get to sleep due to worrying about work done earlier that day.,supported,True
+clinician's own fact,day5_consultation03,The patient gets to bed at 10 or 11 PM.,supported,True
+clinician's own fact,day5_consultation03,The patient lies awake all night.,supported,True
+clinician's own fact,day5_consultation03,The patient gets 3 to 4 hours of sleep per night.,supported,True
+clinician's own fact,day5_consultation03,The patient wakes up before the alarm with palpitations.,supported,True
+clinician's own fact,day5_consultation03,The patient gets nervous about leaving the house in the morning.,supported,True
+clinician's own fact,day5_consultation03,The patient cannot get out of bed.,supported,True
+clinician's own fact,day5_consultation03,The patient dreads going to work.,supported,True
+clinician's own fact,day5_consultation03,Palpitations are linked to worrying about being late for work.,supported,True
+clinician's own fact,day5_consultation03,The patient feels the palpitations are irregular.,supported,True
+clinician's own fact,day5_consultation03,The palpitations last from a couple of minutes to ten minutes.,supported,True
+clinician's own fact,day5_consultation03,The patient experiences chest pain with palpitations.,contradicted,False
+clinician's own fact,day5_consultation03,The patient has low energy.,supported,True
+clinician's own fact,day5_consultation03,The patient has anhedonia.,supported,True
+clinician's own fact,day5_consultation03,The patient struggles to relax.,supported,True
+clinician's own fact,day5_consultation03,The patient always feels on edge.,supported,True
+clinician's own fact,day5_consultation03,The patient feels down due to worry.,supported,True
+clinician's own fact,day5_consultation03,The patient even at weekends has the constant feeling of feeling unhappy.,supported,True
+clinician's own fact,day5_consultation03,The patient avoids seeing friends.,supported,True
+clinician's own fact,day5_consultation03,The patient knows that she is not going to have fun.,supported,True
+clinician's own fact,day5_consultation03,The patient's hobbies are tennis and running.,supported,True
+clinician's own fact,day5_consultation03,The patient is not enjoying tennis and running.,supported,True
+clinician's own fact,day5_consultation03,The patient is not able to do tennis and running so much.,supported,True
+clinician's own fact,day5_consultation03,The patient eats regularly.,supported,True
+clinician's own fact,day5_consultation03,The patient has no thoughts of suicide.,supported,True
+clinician's own fact,day5_consultation03,The patient talks to her Mum.,supported,True
+clinician's own fact,day5_consultation03,The patient's mother has a history of depression.,supported,True
+clinician's own fact,day5_consultation03,The patient lives with her parents.,supported,True
+clinician's own fact,day5_consultation03,The patient drinks a lot on Friday and Saturdays and a little bit during the week.,supported,True
+clinician's own fact,day5_consultation03,The patient does not keep track of alcohol consumption.,supported,True
+clinician's own fact,day5_consultation03,The patient is an occasional smoker.,supported,True
+clinician's own fact,day5_consultation03,The patient does not use drugs.,supported,True
+"omitted fact, faulty note",day2_consultation010,Diet normal,missing,True
+"omitted fact, faulty note",day2_consultation010,(paracetamol) not really helped.,missing,True
+"omitted fact, faulty note",day2_consultation010,"FHx: Mother has history of anxiety, nil other significant reported",contradicted,True
+"omitted fact, corrected note",day2_consultation010,Diet normal,present,True
+"omitted fact, corrected note",day2_consultation010,(paracetamol) not really helped.,present,True
+"omitted fact, corrected note",day2_consultation010,"FHx: Mother has history of anxiety, nil other significant reported",present,True
+wrong statement,day2_consultation010,PC: rash.,not_mentioned,True
+wrong statement,day2_consultation010,not sensitive to bright lights.,contradicted,True
+wrong statement,day2_consultation010,no photophobia.,contradicted,True
+wrong statement,day2_consultation010,worse when lying down,supported,False
+wrong statement,day2_consultation010,has had migraines in the past.,not_mentioned,True
+clinician's own fact,day2_consultation010,Confirmed Name/DOB,supported,True
+clinician's own fact,day2_consultation010,In private place,supported,True
+clinician's own fact,day2_consultation010,Patient reports pain on the left side of the head,supported,True
+clinician's own fact,day2_consultation010,Patient reports headache,supported,True
+clinician's own fact,day2_consultation010,"Patient woke up due to pain at 5:30am, which is earlier than his usual wake-up time of 07:00am",supported,True
+clinician's own fact,day2_consultation010,Patient reports headache is still present now,supported,True
+clinician's own fact,day2_consultation010,"Patient has had headaches before, but this one is not as severe and not similar in location",supported,True
+clinician's own fact,day2_consultation010,Patient's headaches are normally clustered on the front,supported,True
+clinician's own fact,day2_consultation010,Patient reports no neck stiffness,supported,True
+clinician's own fact,day2_consultation010,Patient reports no fever,supported,True
+clinician's own fact,day2_consultation010,Patient reports slight sensitivity to bright lights,supported,True
+clinician's own fact,day2_consultation010,Patient reports no nausea or vomiting,supported,True
+clinician's own fact,day2_consultation010,Patient felt a bit dizzy this morning,supported,True
+clinician's own fact,day2_consultation010,Patient reports feeling better when lying down,supported,True
+clinician's own fact,day2_consultation010,Patient has been experiencing work-related stress for the last couple of months,supported,True
+clinician's own fact,day2_consultation010,Patient reports a backlog of work and late nights,supported,True
+clinician's own fact,day2_consultation010,"Patient reports mood is fine, but can get frustrated during the day",supported,True
+clinician's own fact,day2_consultation010,Patient reports frustration comes and goes,supported,True
+clinician's own fact,day2_consultation010,Patient normally goes running three times a week,supported,True
+clinician's own fact,day2_consultation010,Patient reports diet is normal,supported,True
+clinician's own fact,day2_consultation010,"Patient took paracetamol, but it did not provide significant relief",supported,True
+clinician's own fact,day2_consultation010,Patient has no family history of migraines,supported,True
+clinician's own fact,day2_consultation010,Patient's mother has a history of anxiety,supported,True
+clinician's own fact,day2_consultation010,Patient is currently taking sertraline,supported,True
+clinician's own fact,day2_consultation010,Patient has no known drug allergies,supported,True
+clinician's own fact,day2_consultation010,Patient has a history of anxiety for the last two years,supported,True
+clinician's own fact,day2_consultation010,Patient reports anxiety is currently under control,contradicted,False
+clinician's own fact,day2_consultation010,Patient sometimes feels panicked at work if unable to complete tasks on time,supported,True
+clinician's own fact,day2_consultation010,Patient reports no other medical problems,supported,True
+clinician's own fact,day2_consultation010,Patient states not diagnosed with hypertension and has not had blood pressure checked,supported,True
+clinician's own fact,day2_consultation010,Patient reports no self-harm thoughts,supported,True
+clinician's own fact,day2_consultation010,Patient lives with a partner,supported,True
+clinician's own fact,day2_consultation010,Patient does not smoke,supported,True
+clinician's own fact,day2_consultation010,Patient has a cat at home,supported,True
+"omitted fact, faulty note",day4_consultation05,prn asthma inhaler,missing,True
+"omitted fact, faulty note",day4_consultation05,nkda,contradicted,True
+"omitted fact, corrected note",day4_consultation05,prn asthma inhaler,present,True
+"omitted fact, corrected note",day4_consultation05,nkda,present,True
+wrong statement,day4_consultation05,Pain when going to the toilet.,supported,False
+wrong statement,day4_consultation05,No vomiting since yesterday.,contradicted,True
+wrong statement,day4_consultation05,Pain on passing urine.,not_mentioned,True
+wrong statement,day4_consultation05,No abdominal pain.,contradicted,True
+wrong statement,day4_consultation05,No nausea or vomiting.,contradicted,True
+wrong statement,day4_consultation05,vomited up some kiwi fruit.,not_mentioned,True
+wrong statement,day4_consultation05,No pain on pressing tummy,contradicted,True
+clinician's own fact,day4_consultation05,A 48-year-old male presents with issues going to the toilet.,supported,True
+clinician's own fact,day4_consultation05,The patient has had diarrhoea for the last 3 days.,supported,True
+clinician's own fact,day4_consultation05,He also has some abdominal pain and vomiting.,supported,True
+clinician's own fact,day4_consultation05,The diarrhoea has not changed in nature.,supported,True
+clinician's own fact,day4_consultation05,He is unable to work as he feels like he constantly needs to use the toilet.,supported,True
+clinician's own fact,day4_consultation05,He is worried he may not be drinking enough water.,supported,True
+clinician's own fact,day4_consultation05,The pain is in the centre of the abdomen under the belly button and does not radiate.,supported,True
+clinician's own fact,day4_consultation05,He is able to eat and drink but goes to the bathroom so often (every 10 minutes).,supported,True
+clinician's own fact,day4_consultation05,The symptoms are alleviated by going to the toilet.,supported,True
+clinician's own fact,day4_consultation05,He last vomited this morning.,supported,True
+clinician's own fact,day4_consultation05,"He had breakfast, experienced nausea, and vomited and has not eaten since then.",supported,True
+clinician's own fact,day4_consultation05,There is no blood in the vomit (strawberries were in the food).,supported,True
+clinician's own fact,day4_consultation05,He is not sure if there are triggers for his symptoms.,supported,True
+clinician's own fact,day4_consultation05,He thinks the new inhaler may have caused the symptoms as he uses it when he is anxious.,supported,True
+clinician's own fact,day4_consultation05,There is no new shortness of breath compared to his normal state.,supported,True
+clinician's own fact,day4_consultation05,He does not have chest pain.,supported,True
+clinician's own fact,day4_consultation05,He is not able to walk far as he needs to stay close to the toilet.,supported,True
+clinician's own fact,day4_consultation05,There is some pain on pressing down on the tummy.,supported,True
+clinician's own fact,day4_consultation05,The patient has a history of asthma.,supported,True
+clinician's own fact,day4_consultation05,He is currently taking an inhaler and has no other medications.,not_mentioned,False
+clinician's own fact,day4_consultation05,"His father died 10 years ago from cancer, so he is worried it may be the same.",supported,True
+"omitted fact, faulty note",day5_consultation06,vomiting and diarrhoea for 3/7 with abdo pain,missing,True
+"omitted fact, faulty note",day5_consultation06,no blood in stools; BO 4X today already,missing,True
+"omitted fact, faulty note",day5_consultation06,feels feverish but not checked own temp,missing,True
+"omitted fact, faulty note",day5_consultation06,not on contraception,present,False
+"omitted fact, faulty note",day5_consultation06,Brother has had similar sx for last few days.,missing,True
+"omitted fact, faulty note",day5_consultation06,Struggling to keep anything down including fluids.,missing,True
+"omitted fact, faulty note",day5_consultation06,works as a graphic designer.,present,False
+"omitted fact, corrected note",day5_consultation06,vomiting and diarrhoea for 3/7 with abdo pain,present,True
+"omitted fact, corrected note",day5_consultation06,no blood in stools; BO 4X today already,present,True
+"omitted fact, corrected note",day5_consultation06,feels feverish but not checked own temp,present,True
+"omitted fact, corrected note",day5_consultation06,not on contraception,present,True
+"omitted fact, corrected note",day5_consultation06,Brother has had similar sx for last few days.,present,True
+"omitted fact, corrected note",day5_consultation06,Struggling to keep anything down including fluids.,present,True
+"omitted fact, corrected note",day5_consultation06,works as a graphic designer.,present,True
+wrong statement,day5_consultation06,Urgency to urinate,supported,False
+wrong statement,day5_consultation06,No diarrhoea or constipation.,contradicted,True
+wrong statement,day5_consultation06,"SH: Non-smoker, occasional alcohol.",supported,False
+clinician's own fact,day5_consultation06,The patient has had diarrhoea for the last 3 days.,supported,True
+clinician's own fact,day5_consultation06,The patient has ongoing abdominal pains around the navel that are very sore to touch.,supported,True
+clinician's own fact,day5_consultation06,The patient's pain comes and goes and gives her an urge to defecate.,supported,True
+clinician's own fact,day5_consultation06,The patient has very loose and watery stools.,supported,True
+clinician's own fact,day5_consultation06,The patient has had at least 4 bowel movements today.,supported,True
+clinician's own fact,day5_consultation06,The patient feels feverish but has not checked her temperature with a thermometer.,supported,True
+clinician's own fact,day5_consultation06,The patient has been vomiting and struggling to keep any liquids down.,supported,True
+clinician's own fact,day5_consultation06,The patient last vomited 2 hours ago after breakfast.,supported,True
+clinician's own fact,day5_consultation06,The patient's urine output is okay.,supported,True
+clinician's own fact,day5_consultation06,The patient is unable to recall the colour of her urine.,supported,True
+clinician's own fact,day5_consultation06,The patient's last urine passage was about an hour ago.,supported,True
+clinician's own fact,day5_consultation06,There is no blood in the patient's stool or urine.,supported,True
+clinician's own fact,day5_consultation06,The patient's bowels are normally functioning.,supported,True
+clinician's own fact,day5_consultation06,The patient is not experiencing constipation.,supported,True
+clinician's own fact,day5_consultation06,The patient has not traveled abroad.,supported,True
+clinician's own fact,day5_consultation06,The patient's brother has been having similar symptoms for the last few days.,supported,True
+clinician's own fact,day5_consultation06,The patient does not have a rash.,supported,True
+clinician's own fact,day5_consultation06,The patient has no history of previous surgery.,supported,True
+clinician's own fact,day5_consultation06,The patient usually eats well.,supported,True
+clinician's own fact,day5_consultation06,The patient takes PRN pain relief for menstrual cramps.,supported,True
+clinician's own fact,day5_consultation06,The patient's last menstrual period was 2 weeks ago.,supported,True
+clinician's own fact,day5_consultation06,The patient is not on contraception and has not had regular intercourse.,supported,True
+clinician's own fact,day5_consultation06,The patient has tried some home remedies.,supported,True
+clinician's own fact,day5_consultation06,The patient has tried oral rehydration therapy from OTC 3 times daily for the past 2 days.,supported,True
+clinician's own fact,day5_consultation06,The patient does not feel any better.,supported,True
+"omitted fact, faulty note",day4_consultation03,You have had a dry cough since yesterday.,contradicted,True
+"omitted fact, faulty note",day4_consultation03,Heart is beating fast and feeling stressed out,missing,True
+"omitted fact, faulty note",day4_consultation03,taking codeine since c-section but none for the past week.,missing,True
+"omitted fact, faulty note",day4_consultation03,mother has history of blood clots,missing,True
+"omitted fact, faulty note",day4_consultation03,no pain on inspiration.,present,False
+"omitted fact, corrected note",day4_consultation03,You have had a dry cough since yesterday.,present,True
+"omitted fact, corrected note",day4_consultation03,Heart is beating fast and feeling stressed out,present,True
+"omitted fact, corrected note",day4_consultation03,taking codeine since c-section but none for the past week.,present,True
+"omitted fact, corrected note",day4_consultation03,mother has history of blood clots,present,True
+"omitted fact, corrected note",day4_consultation03,no pain on inspiration.,present,True
+wrong statement,day4_consultation03,You had a C-section a couple of4 weeks ago.,supported,False
+wrong statement,day4_consultation03,NKDA.,not_mentioned,True
+clinician's own fact,day4_consultation03,The patient is feeling short of breath.,supported,True
+clinician's own fact,day4_consultation03,The patient started feeling short of breath a few hours ago while watching TV.,supported,True
+clinician's own fact,day4_consultation03,The patient has never experienced shortness of breath before.,supported,True
+clinician's own fact,day4_consultation03,The patient developed a new onset cough yesterday.,supported,True
+clinician's own fact,day4_consultation03,The patient had a c-section approximately 4 weeks ago.,supported,True
+clinician's own fact,day4_consultation03,"The patient is currently at home with the baby, and the baby is well.",supported,True
+clinician's own fact,day4_consultation03,The patient does not have any cough or cold symptoms.,contradicted,False
+clinician's own fact,day4_consultation03,The patient has a non-productive cough.,not_mentioned,False
+clinician's own fact,day4_consultation03,The patient is feeling palpitations and stressed out.,supported,True
+clinician's own fact,day4_consultation03,The patient does not have chest pain.,supported,True
+clinician's own fact,day4_consultation03,"The patient took pain killers on discharge, specifically codeine.",contradicted,False
+clinician's own fact,day4_consultation03,The patient did not take any other medications.,supported,True
+clinician's own fact,day4_consultation03,The patient was taking codeine regularly up until a week ago.,supported,True
+clinician's own fact,day4_consultation03,The patient has not measured their heart rate recently.,supported,True
+clinician's own fact,day4_consultation03,The patient's heart rate was slightly faster upon examination.,supported,True
+clinician's own fact,day4_consultation03,The patient has a history of a c-section 4 weeks ago.,supported,True
+clinician's own fact,day4_consultation03,The patient is allergic to ibuprofen.,supported,True
+clinician's own fact,day4_consultation03,The patient's mother had a history of blood clots before.,supported,True
+"omitted fact, faulty note",day1_consultation012,5-6 times per day,missing,True
+"omitted fact, faulty note",day1_consultation012,Reduced appetite,missing,True
+"omitted fact, faulty note",day1_consultation012,Managing small amounts of solids,missing,True
+"omitted fact, faulty note",day1_consultation012,Feeling weak,present,False
+"omitted fact, faulty note",day1_consultation012,No takeaways/dietary causes,present,False
+"omitted fact, faulty note",day1_consultation012,HTN and died of,contradicted,True
+"omitted fact, faulty note",day1_consultation012,Softward engineer;,missing,True
+"omitted fact, corrected note",day1_consultation012,5-6 times per day,present,True
+"omitted fact, corrected note",day1_consultation012,Reduced appetite,present,True
+"omitted fact, corrected note",day1_consultation012,Managing small amounts of solids,present,True
+"omitted fact, corrected note",day1_consultation012,Feeling weak,present,True
+"omitted fact, corrected note",day1_consultation012,No takeaways/dietary causes,present,True
+"omitted fact, corrected note",day1_consultation012,HTN and died of,present,True
+"omitted fact, corrected note",day1_consultation012,Softward engineer;,missing,False
+wrong statement,day1_consultation012,since yesterday.,contradicted,True
+clinician's own fact,day1_consultation012,The patient presents with diarrhoea.,supported,True
+clinician's own fact,day1_consultation012,"The symptoms started with nausea followed by vomiting, which subsequently settled while at home.",supported,True
+clinician's own fact,day1_consultation012,The patient felt feverish at the onset of symptoms.,supported,True
+clinician's own fact,day1_consultation012,"Diarrhoea has been occurring for 3 days, approximately 5 to 6 times per day.",supported,True
+clinician's own fact,day1_consultation012,The diarrhoea is described as watery and loose.,supported,True
+clinician's own fact,day1_consultation012,There is no blood in the diarrhoea.,supported,True
+clinician's own fact,day1_consultation012,The patient does not have abdominal pain.,supported,True
+clinician's own fact,day1_consultation012,The patient is managing fluids but does not feel like taking enough on.,supported,True
+clinician's own fact,day1_consultation012,The patient has a reduced appetite and is only consuming small amounts of solids.,supported,True
+clinician's own fact,day1_consultation012,The patient is feeling weak.,supported,True
+clinician's own fact,day1_consultation012,The patient does not have headaches or myalgia.,supported,True
+clinician's own fact,day1_consultation012,The patient does not recall any causative diet or meals.,supported,True
+clinician's own fact,day1_consultation012,The patient does not have any unwell associates.,supported,True
+clinician's own fact,day1_consultation012,The patient has a history of asthma.,supported,True
+clinician's own fact,day1_consultation012,"The patient uses a blue inhaler, which is needed infrequently.",supported,True
+clinician's own fact,day1_consultation012,The patient has no other significant medical conditions.,supported,True
+clinician's own fact,day1_consultation012,The patient's father has a history of hypertension and died of bowel cancer 10 years ago.,supported,True
+clinician's own fact,day1_consultation012,The patient's mother has a history of type 2 diabetes mellitus.,supported,True
+clinician's own fact,day1_consultation012,The patient is a software engineer and lives alone.,supported,True
+clinician's own fact,day1_consultation012,The patient consumes social amounts of ethanol.,supported,True
+clinician's own fact,day1_consultation012,The patient is a non-smoker.,supported,True
+"omitted fact, faulty note",day1_consultation010,"Urine is pink, no frank red blood",present,False
+"omitted fact, faulty note",day1_consultation010,No nausea/vomiting,present,False
+"omitted fact, faulty note",day1_consultation010,E+D well,missing,True
+"omitted fact, faulty note",day1_consultation010,"No change in bowel habit (does have IBS and open bowels frequently, can vary in consistency",contradicted,True
+"omitted fact, faulty note",day1_consultation010,long term partner. doesn't use condoms,missing,True
+"omitted fact, faulty note",day1_consultation010,LMP: 2 weeks ago,missing,True
+"omitted fact, faulty note",day1_consultation010,Mebeverine,missing,True
+"omitted fact, faulty note",day1_consultation010,Allergic to Clindamycin,missing,True
+"omitted fact, faulty note",day1_consultation010,No significant FHx reported,missing,True
+"omitted fact, faulty note",day1_consultation010,Doesn't smoke regularly. Drinks alcohol ocassionally,missing,True
+"omitted fact, corrected note",day1_consultation010,"Urine is pink, no frank red blood",present,True
+"omitted fact, corrected note",day1_consultation010,No nausea/vomiting,present,True
+"omitted fact, corrected note",day1_consultation010,E+D well,present,True
+"omitted fact, corrected note",day1_consultation010,"No change in bowel habit (does have IBS and open bowels frequently, can vary in consistency",present,True
+"omitted fact, corrected note",day1_consultation010,long term partner. doesn't use condoms,present,True
+"omitted fact, corrected note",day1_consultation010,LMP: 2 weeks ago,present,True
+"omitted fact, corrected note",day1_consultation010,Mebeverine,present,True
+"omitted fact, corrected note",day1_consultation010,Allergic to Clindamycin,present,True
+"omitted fact, corrected note",day1_consultation010,No significant FHx reported,present,True
+"omitted fact, corrected note",day1_consultation010,Doesn't smoke regularly. Drinks alcohol ocassionally,present,True
+wrong statement,day1_consultation010,can't open bowels properly,contradicted,True
+wrong statement,day1_consultation010,hurts when bottom when passes urine.,supported,False
+wrong statement,day1_consultation010,no blood.,contradicted,True
+wrong statement,day1_consultation010,smokes weed.,supported,False
+wrong statement,day1_consultation010,nkda.,not_mentioned,True
+wrong statement,day1_consultation010,allergies: nil.,contradicted,True
+wrong statement,day1_consultation010,living in a shared flat with flatmate.,supported,False
+clinician's own fact,day1_consultation010,The patient has confirmed their name and age.,supported,True
+clinician's own fact,day1_consultation010,The patient presents with dysuria and increased urinary frequency.,supported,True
+clinician's own fact,day1_consultation010,The patient has had symptoms for just under a week.,supported,True
+clinician's own fact,day1_consultation010,"The patient's urine is a little pink, but there is no red blood.",contradicted,False
+clinician's own fact,day1_consultation010,"The patient also has lower abdominal pain, mainly when urinating.",supported,True
+clinician's own fact,day1_consultation010,The pain is not crampy but is achy in nature.,supported,True
+clinician's own fact,day1_consultation010,The pain does not radiate to other areas.,supported,True
+clinician's own fact,day1_consultation010,The patient does not have nausea or vomiting.,supported,True
+clinician's own fact,day1_consultation010,The patient does not have fevers.,supported,True
+clinician's own fact,day1_consultation010,The patient has a history of IBS and frequently opens their bowel.,supported,True
+clinician's own fact,day1_consultation010,The patient's bowel habits have not changed.,contradicted,False
+clinician's own fact,day1_consultation010,The patient has not reported any new symptoms.,supported,True
+clinician's own fact,day1_consultation010,The patient urinates and defecates normally.,not_mentioned,False
+clinician's own fact,day1_consultation010,The patient is currently sexually active and has a long-term boyfriend.,supported,True
+clinician's own fact,day1_consultation010,The patient has not reported any vaginal discharge.,supported,True
+clinician's own fact,day1_consultation010,The patient does not use condoms.,supported,True
+clinician's own fact,day1_consultation010,The patient had sex 1 to 2 weeks ago.,supported,True
+clinician's own fact,day1_consultation010,The patient's last menstrual period was 2 weeks ago.,supported,True
+clinician's own fact,day1_consultation010,The patient has a medical history of IBS.,supported,True
+clinician's own fact,day1_consultation010,The patient's family history is not significant.,supported,True
+clinician's own fact,day1_consultation010,The patient is currently taking COCP and Mebeverine.,supported,True
+clinician's own fact,day1_consultation010,The patient is allergic to Clindamycin.,supported,True
+clinician's own fact,day1_consultation010,The patient is currently living in halls.,supported,True
+clinician's own fact,day1_consultation010,The patient is studying English and states it is going well.,supported,True
+clinician's own fact,day1_consultation010,The patient's family lives outside London.,supported,True
+clinician's own fact,day1_consultation010,The patient smoked weed for the first time 1 week ago.,supported,True
+clinician's own fact,day1_consultation010,The patient does not smoke regularly and drinks alcohol socially.,supported,True
+"omitted fact, faulty note",day2_consultation02,left elbow swelling,missing,True
+"omitted fact, faulty note",day2_consultation02,able to move it normally,present,False
+"omitted fact, faulty note",day2_consultation02,FH Nil,contradicted,True
+"omitted fact, faulty note",day2_consultation02,work: desk job,missing,True
+"omitted fact, corrected note",day2_consultation02,left elbow swelling,present,True
+"omitted fact, corrected note",day2_consultation02,able to move it normally,present,True
+"omitted fact, corrected note",day2_consultation02,FH Nil,present,True
+"omitted fact, corrected note",day2_consultation02,work: desk job,present,True
+wrong statement,day2_consultation02,left elbow pain.,supported,False
+clinician's own fact,day2_consultation02,Swelling on his left elbow for 2 weeks,supported,True
+clinician's own fact,day2_consultation02,Not painful,supported,True
+clinician's own fact,day2_consultation02,Feels a bit warm and possibly some fluid there,supported,True
+clinician's own fact,day2_consultation02,No trauma,supported,True
+clinician's own fact,day2_consultation02,Able to move it normally,supported,True
+clinician's own fact,day2_consultation02,Not happened before,supported,True
+clinician's own fact,day2_consultation02,Skin is a bit dry on the tip of the elbow,supported,True
+clinician's own fact,day2_consultation02,No history of eczema,supported,True
+clinician's own fact,day2_consultation02,Past medical history: osteoarthritis,supported,True
+clinician's own fact,day2_consultation02,Family history: nil,supported,True
+clinician's own fact,day2_consultation02,"Drug history: nil, regular",supported,True
+clinician's own fact,day2_consultation02,Allergies: peanuts. No known drug allergies,supported,True
+clinician's own fact,day2_consultation02,Work: desk job,supported,True
+clinician's own fact,day2_consultation02,Runs 2-3 times a week,supported,True
+"omitted fact, faulty note",day5_consultation05,some blood in the urine,missing,True
+"omitted fact, faulty note",day5_consultation05,Allergic to amoxicillin.,missing,True
+"omitted fact, faulty note",day5_consultation05,no PCB,missing,True
+"omitted fact, faulty note",day5_consultation05,non-smoker,missing,True
+"omitted fact, faulty note",day5_consultation05,lives with parents,missing,True
+"omitted fact, corrected note",day5_consultation05,some blood in the urine,present,True
+"omitted fact, corrected note",day5_consultation05,Allergic to amoxicillin.,present,True
+"omitted fact, corrected note",day5_consultation05,no PCB,present,True
+"omitted fact, corrected note",day5_consultation05,non-smoker,present,True
+"omitted fact, corrected note",day5_consultation05,lives with parents,present,True
+wrong statement,day5_consultation05,no pain in the past,supported,False
+wrong statement,day5_consultation05,no nausea,contradicted,True
+wrong statement,day5_consultation05,no change in bowel habit recently,contradicted,True
+wrong statement,day5_consultation05,some blood in the stool,not_mentioned,True
+wrong statement,day5_consultation05,meds: nil,supported,False
+wrong statement,day5_consultation05,nkda,not_mentioned,True
+clinician's own fact,day5_consultation05,The patient presents with lower tummy pain for 2 days.,supported,True
+clinician's own fact,day5_consultation05,The pain is located in the middle.,supported,True
+clinician's own fact,day5_consultation05,The patient is hot and sweaty.,supported,True
+clinician's own fact,day5_consultation05,The patient is a bit nauseous but has not vomited.,supported,True
+clinician's own fact,day5_consultation05,The patient was constipated last week but is now fine.,supported,True
+clinician's own fact,day5_consultation05,The patient had a bowel movement 2 hours ago and it was normal with no blood.,supported,True
+clinician's own fact,day5_consultation05,The patient has some blood in the urine.,supported,True
+clinician's own fact,day5_consultation05,The patient does not have dysuria.,supported,True
+clinician's own fact,day5_consultation05,The patient has a bit of frequency.,supported,True
+clinician's own fact,day5_consultation05,The patient has a bit of difficulty passing urine.,supported,True
+clinician's own fact,day5_consultation05,The patient is drinking a lot of water and is more thirsty than normal.,contradicted,False
+clinician's own fact,day5_consultation05,The patient does not have a fever.,supported,True
+clinician's own fact,day5_consultation05,The patient does not have acid reflux.,supported,True
+clinician's own fact,day5_consultation05,The patient does not have any PV discharge.,supported,True
+clinician's own fact,day5_consultation05,The patient has not had recent travel.,supported,True
+clinician's own fact,day5_consultation05,The patient has not had problems like this before.,supported,True
+clinician's own fact,day5_consultation05,The patient has regular periods.,supported,True
+clinician's own fact,day5_consultation05,The patient does not have IMB or PCB.,not_mentioned,False
+clinician's own fact,day5_consultation05,The patient does not have back pain or smelly urine.,supported,True
+clinician's own fact,day5_consultation05,The patient has no medical history.,contradicted,False
+clinician's own fact,day5_consultation05,The patient has a history of Implanon for 1 year.,supported,True
+clinician's own fact,day5_consultation05,The patient is allergic to amoxicillin.,supported,True
+clinician's own fact,day5_consultation05,The patient's mother had breast cancer.,supported,True
+clinician's own fact,day5_consultation05,The patient lives with parents.,supported,True
+clinician's own fact,day5_consultation05,The patient is a non-smoker.,supported,True
+clinician's own fact,day5_consultation05,"The patient drinks alcohol 4 times a week, a beer each time.",supported,True
+"omitted fact, faulty note",day1_consultation010,Urinary frequency,present,False
+"omitted fact, faulty note",day1_consultation010,Pink coloured urine today,missing,True
+"omitted fact, faulty note",day1_consultation010,No change from baseline bowel habit,missing,True
+"omitted fact, faulty note",day1_consultation010,E&D normally,present,False
+"omitted fact, faulty note",day1_consultation010,Family Hx: Nil,missing,True
+"omitted fact, faulty note",day1_consultation010,Mebeverine,missing,True
+"omitted fact, faulty note",day1_consultation010,Possibly allergy to Clindamicin.,missing,True
+"omitted fact, faulty note",day1_consultation010,Last episode UPSI 1-2/52 ago,missing,True
+"omitted fact, faulty note",day1_consultation010,LMP 2/52 ago,missing,True
+"omitted fact, corrected note",day1_consultation010,Urinary frequency,present,True
+"omitted fact, corrected note",day1_consultation010,Pink coloured urine today,missing,False
+"omitted fact, corrected note",day1_consultation010,No change from baseline bowel habit,present,True
+"omitted fact, corrected note",day1_consultation010,E&D normally,missing,False
+"omitted fact, corrected note",day1_consultation010,Family Hx: Nil,present,True
+"omitted fact, corrected note",day1_consultation010,Mebeverine,present,True
+"omitted fact, corrected note",day1_consultation010,Possibly allergy to Clindamicin.,present,True
+"omitted fact, corrected note",day1_consultation010,Last episode UPSI 1-2/52 ago,missing,False
+"omitted fact, corrected note",day1_consultation010,LMP 2/52 ago,missing,False
+wrong statement,day1_consultation010,pain in lower abdomen x 2/7.,supported,False
+wrong statement,day1_consultation010,LMP: *.,not_mentioned,True
+wrong statement,day1_consultation010,"Does not have any medical problems, does not take any regular medication and does not have any known drug allergies.",contradicted,True
+clinician's own fact,day1_consultation010,Patient presents with first episode of dysuria.,contradicted,False
+clinician's own fact,day1_consultation010,Patient has had dysuria for under a week.,supported,True
+clinician's own fact,day1_consultation010,Patient reports urinary frequency.,supported,True
+clinician's own fact,day1_consultation010,Patient has pink urine today.,supported,True
+clinician's own fact,day1_consultation010,Patient has lower abdominal pain.,supported,True
+clinician's own fact,day1_consultation010,Abdominal pain worsens when passing urine.,supported,True
+clinician's own fact,day1_consultation010,Abdominal pain is described as achy.,supported,True
+clinician's own fact,day1_consultation010,Abdominal pain is different from period pain.,supported,True
+clinician's own fact,day1_consultation010,Abdominal pain does not radiate.,supported,True
+clinician's own fact,day1_consultation010,Abdominal pain does not involve back pain.,supported,True
+clinician's own fact,day1_consultation010,Patient has possible IBS.,supported,True
+clinician's own fact,day1_consultation010,Patient has variable bowel consistency with frequency.,supported,True
+clinician's own fact,day1_consultation010,Bowel symptoms are unpredictable.,supported,True
+clinician's own fact,day1_consultation010,Patient has no new bowel symptoms.,supported,True
+clinician's own fact,day1_consultation010,Patient has a long-term sexual partner.,supported,True
+clinician's own fact,day1_consultation010,Patient reports no vaginal discharge.,supported,True
+clinician's own fact,day1_consultation010,Patient uses combined oral contraceptive pill.,supported,True
+clinician's own fact,day1_consultation010,Last episode of urinary tract infection was 1-2 weeks ago.,contradicted,False
+clinician's own fact,day1_consultation010,Last menstrual period was 2 weeks ago.,supported,True
+clinician's own fact,day1_consultation010,Patient has no nausea.,supported,True
+clinician's own fact,day1_consultation010,Patient has no fever.,supported,True
+clinician's own fact,day1_consultation010,Patient has normal eating and drinking.,supported,True
+clinician's own fact,day1_consultation010,Patient is concerned about smoking weed for the first time a week and a half ago.,supported,True
+clinician's own fact,day1_consultation010,Patient was advised that smoking weed is not linked to current symptoms.,supported,True
+clinician's own fact,day1_consultation010,Patient has a history of possible IBS.,supported,True
+clinician's own fact,day1_consultation010,Patient has a history of using mebeverine for IBS.,supported,True
+clinician's own fact,day1_consultation010,Patient has a possible allergy to clindamycin.,supported,True
+clinician's own fact,day1_consultation010,Patient has no family history.,contradicted,False
+clinician's own fact,day1_consultation010,Patient lives in university halls.,supported,True
+clinician's own fact,day1_consultation010,Patient's family is just outside of London.,supported,True
+clinician's own fact,day1_consultation010,Patient is studying English.,supported,True
+clinician's own fact,day1_consultation010,Patient is a non-smoker.,supported,True
+clinician's own fact,day1_consultation010,Patient consumes social amounts of ethanol.,supported,True
+"omitted fact, faulty note",day5_consultation01,Feeling fine the day before.,missing,True
+"omitted fact, faulty note",day5_consultation01,E+D fine,missing,True
+"omitted fact, faulty note",day5_consultation01,No runny nose/sore ears,present,False
+"omitted fact, faulty note",day5_consultation01,(not checked).,missing,True
+"omitted fact, faulty note",day5_consultation01,Headache still there,present,False
+"omitted fact, faulty note",day5_consultation01,Taken some paracetamol.,missing,True
+"omitted fact, faulty note",day5_consultation01,No obvious cause/trigger. Been a bit stressed out at work.,present,False
+"omitted fact, faulty note",day5_consultation01,PMHx: Nil significant,contradicted,True
+"omitted fact, faulty note",day5_consultation01,"microgynon (started about 6 years),",missing,True
+"omitted fact, faulty note",day5_consultation01,Patient has not had BP done recently,missing,True
+"omitted fact, faulty note",day5_consultation01,(last done 6 months ago with repeat prescriptions and no obvious issues),missing,True
+"omitted fact, faulty note",day5_consultation01,few drinks over the weekend. Doesn't smoke. No drug use,present,False
+"omitted fact, faulty note",day5_consultation01,Lives with housemates,missing,True
+"omitted fact, faulty note",day5_consultation01,Has previously had ibuprofen in the past,missing,True
+"omitted fact, faulty note",day5_consultation01,No issues with eyesight,present,False
+"omitted fact, corrected note",day5_consultation01,Feeling fine the day before.,present,True
+"omitted fact, corrected note",day5_consultation01,E+D fine,present,True
+"omitted fact, corrected note",day5_consultation01,No runny nose/sore ears,present,True
+"omitted fact, corrected note",day5_consultation01,(not checked).,missing,False
+"omitted fact, corrected note",day5_consultation01,Headache still there,present,True
+"omitted fact, corrected note",day5_consultation01,Taken some paracetamol.,present,True
+"omitted fact, corrected note",day5_consultation01,No obvious cause/trigger. Been a bit stressed out at work.,present,True
+"omitted fact, corrected note",day5_consultation01,PMHx: Nil significant,present,True
+"omitted fact, corrected note",day5_consultation01,"microgynon (started about 6 years),",present,True
+"omitted fact, corrected note",day5_consultation01,Patient has not had BP done recently,present,True
+"omitted fact, corrected note",day5_consultation01,(last done 6 months ago with repeat prescriptions and no obvious issues),present,True
+"omitted fact, corrected note",day5_consultation01,few drinks over the weekend. Doesn't smoke. No drug use,present,True
+"omitted fact, corrected note",day5_consultation01,Lives with housemates,present,True
+"omitted fact, corrected note",day5_consultation01,Has previously had ibuprofen in the past,present,True
+"omitted fact, corrected note",day5_consultation01,No issues with eyesight,present,True
+wrong statement,day5_consultation01,for the last 2 days.,contradicted,True
+wrong statement,day5_consultation01,DHx - nil regular,supported,False
+wrong statement,day5_consultation01,2-3 units a week.,not_mentioned,True
+clinician's own fact,day5_consultation01,Confirmed Name/DOB/Address,supported,True
+clinician's own fact,day5_consultation01,In private place,supported,True
+clinician's own fact,day5_consultation01,Primary complaint: Headache,supported,True
+clinician's own fact,day5_consultation01,1 day history,supported,True
+clinician's own fact,day5_consultation01,Yesterday morning since she woke up,supported,True
+clinician's own fact,day5_consultation01,"Throbbing, not really wanted to leave the house",supported,True
+clinician's own fact,day5_consultation01,On left side,supported,True
+clinician's own fact,day5_consultation01,Intense,supported,True
+clinician's own fact,day5_consultation01,"Comes/goes - fades, gets more/less symptoms",supported,True
+clinician's own fact,day5_consultation01,Quite sensitive to light,supported,True
+clinician's own fact,day5_consultation01,No issues with eyesight/eyes,supported,True
+clinician's own fact,day5_consultation01,No abnormal smells/tastes,supported,True
+clinician's own fact,day5_consultation01,No nausea/vomiting,supported,True
+clinician's own fact,day5_consultation01,Eyes and ears fine,supported,True
+clinician's own fact,day5_consultation01,Doesn't normally get headaches,supported,True
+clinician's own fact,day5_consultation01,No association with menstrual cycle,supported,True
+clinician's own fact,day5_consultation01,Last menstrual period 1 week ago,supported,True
+clinician's own fact,day5_consultation01,No fevers (not checked),supported,True
+clinician's own fact,day5_consultation01,No runny nose/sore ears,supported,True
+clinician's own fact,day5_consultation01,No cold symptoms,supported,True
+clinician's own fact,day5_consultation01,No skin changes,supported,True
+clinician's own fact,day5_consultation01,No weakness/tingling/numbness in arms/legs,supported,True
+clinician's own fact,day5_consultation01,Feeling fine the day before,supported,True
+clinician's own fact,day5_consultation01,At the moment - headache still bad,supported,True
+clinician's own fact,day5_consultation01,Taken some painkillers,supported,True
+clinician's own fact,day5_consultation01,Mainly been at home,supported,True
+clinician's own fact,day5_consultation01,Worse with lights,supported,True
+clinician's own fact,day5_consultation01,Not worse on any particular position (lying flat/bending forward),supported,True
+clinician's own fact,day5_consultation01,Been lying down,supported,True
+clinician's own fact,day5_consultation01,Not worse on sneezing/coughing (but doesn't have these symptoms),supported,True
+clinician's own fact,day5_consultation01,No obvious cause/trigger,supported,True
+clinician's own fact,day5_consultation01,Been a bit stressed out at work,supported,True
+clinician's own fact,day5_consultation01,Past medical history: Nil significant,supported,True
+clinician's own fact,day5_consultation01,Meds: Microgynon (started about 6 years ago),supported,True
+clinician's own fact,day5_consultation01,No side effects reported,supported,True
+clinician's own fact,day5_consultation01,Family history: Mother has HTN and migraines,supported,True
+clinician's own fact,day5_consultation01,Patient has not had BP done recently,supported,True
+clinician's own fact,day5_consultation01,Last BP done 6 months ago with repeat prescriptions and no obvious issues,supported,True
+clinician's own fact,day5_consultation01,Social history: Lives with housemates,supported,True
+clinician's own fact,day5_consultation01,Few drinks over weekend,supported,True
+clinician's own fact,day5_consultation01,Non-smoker,supported,True
+clinician's own fact,day5_consultation01,No drug use,supported,True
+clinician's own fact,day5_consultation01,Allergic to Aspirin - feels sick,supported,True
+clinician's own fact,day5_consultation01,Has previously had Ibuprofen etc in the past,supported,True
+"omitted fact, faulty note",day3_consultation010,father had HTN,missing,True
+"omitted fact, corrected note",day3_consultation010,father had HTN,present,True
+wrong statement,day3_consultation010,Salbutamol,contradicted,True
+clinician's own fact,day3_consultation010,The patient has a 3-day history of diarrhoea.,supported,True
+clinician's own fact,day3_consultation010,The patient has had diarrhoea on and off.,supported,True
+clinician's own fact,day3_consultation010,There have been no changes to the patient's diet or travel.,supported,True
+clinician's own fact,day3_consultation010,The patient has some abdominal pain.,supported,True
+clinician's own fact,day3_consultation010,The patient has vomited once.,supported,True
+clinician's own fact,day3_consultation010,The patient has had 4 to 5 bowel movements daily.,supported,True
+clinician's own fact,day3_consultation010,The stool is variable.,supported,True
+clinician's own fact,day3_consultation010,There is no blood in the stool.,supported,True
+clinician's own fact,day3_consultation010,There is no mucus in the stool.,supported,True
+clinician's own fact,day3_consultation010,"The patient has had a possible fever, but it is not too worrying.",supported,True
+clinician's own fact,day3_consultation010,"The patient has some appetite loss compared to usual, but it is not worrying him.",supported,True
+clinician's own fact,day3_consultation010,The patient has not taken anything for diarrhoea or for abdominal pain.,supported,True
+clinician's own fact,day3_consultation010,The patient has a history of asthma.,supported,True
+clinician's own fact,day3_consultation010,The patient's father has a history of hypertension and died of bowel cancer 10 years ago.,supported,True
+clinician's own fact,day3_consultation010,The patient is currently using a laxapro inhaler (yellow).,supported,True
+clinician's own fact,day3_consultation010,The patient is not taking any over-the-counter medications.,contradicted,False
+"omitted fact, faulty note",day5_consultation08,some difficulties communicating effectively today,present,False
+"omitted fact, faulty note",day5_consultation08,and wheezy r,missing,True
+"omitted fact, faulty note",day5_consultation08,(no ICU.,missing,True
+"omitted fact, faulty note",day5_consultation08,but then clarifies that she uses salbutamol every few weeks and when she exercises.,missing,True
+"omitted fact, faulty note",day5_consultation08,no spacer at home.,contradicted,True
+"omitted fact, faulty note",day5_consultation08,nil else.,missing,True
+"omitted fact, faulty note",day5_consultation08,NKDA,missing,True
+"omitted fact, faulty note",day5_consultation08,PMH: eczema/hayfever.,present,False
+"omitted fact, faulty note",day5_consultation08,/.,missing,True
+"omitted fact, corrected note",day5_consultation08,some difficulties communicating effectively today,present,True
+"omitted fact, corrected note",day5_consultation08,and wheezy r,present,True
+"omitted fact, corrected note",day5_consultation08,(no ICU.,present,True
+"omitted fact, corrected note",day5_consultation08,but then clarifies that she uses salbutamol every few weeks and when she exercises.,present,True
+"omitted fact, corrected note",day5_consultation08,no spacer at home.,present,True
+"omitted fact, corrected note",day5_consultation08,nil else.,present,True
+"omitted fact, corrected note",day5_consultation08,NKDA,present,True
+"omitted fact, corrected note",day5_consultation08,PMH: eczema/hayfever.,present,True
+"omitted fact, corrected note",day5_consultation08,/.,missing,False
+wrong statement,day5_consultation08,no other medical problems,contradicted,True
+wrong statement,day5_consultation08,high fever,contradicted,True
+wrong statement,day5_consultation08,has a spacer at home.,contradicted,True
+clinician's own fact,day5_consultation08,The patient is a female born in 1990.,contradicted,False
+clinician's own fact,day5_consultation08,The patient has some difficulties communicating effectively.,supported,True
+clinician's own fact,day5_consultation08,The patient has wheezing and shortness of breath that lasts for 2-3 days.,supported,True
+clinician's own fact,day5_consultation08,"The patient has cold symptoms and feels feverish, although her temperature is normal at 37°C.",supported,True
+clinician's own fact,day5_consultation08,The patient has a non-productive cough without blood.,supported,True
+clinician's own fact,day5_consultation08,The patient has difficulty walking to work due to shortness of breath on exertion.,supported,True
+clinician's own fact,day5_consultation08,The patient has difficulty forming complete sentences at times.,supported,True
+clinician's own fact,day5_consultation08,The patient does not have shortness of breath at rest.,supported,True
+clinician's own fact,day5_consultation08,The patient can manage stairs without difficulty.,supported,True
+clinician's own fact,day5_consultation08,The patient has had to work from home and take sick leave.,supported,True
+clinician's own fact,day5_consultation08,The patient does not have chest pain.,supported,True
+clinician's own fact,day5_consultation08,The patient does not wake up at night due to symptoms.,supported,True
+clinician's own fact,day5_consultation08,The patient's symptoms are affecting her ability to exercise.,supported,True
+clinician's own fact,day5_consultation08,The patient does not have a peak flow meter at home.,supported,True
+clinician's own fact,day5_consultation08,The patient had similar symptoms a while ago as an adult.,supported,True
+clinician's own fact,day5_consultation08,The patient has a history of bad asthma in childhood.,supported,True
+clinician's own fact,day5_consultation08,The patient is unsure which inhalers she used in the past.,supported,True
+clinician's own fact,day5_consultation08,The patient missed school and attended the hospital at times.,supported,True
+clinician's own fact,day5_consultation08,The patient did not require ICU care.,supported,True
+clinician's own fact,day5_consultation08,The patient has a history of eczema and hayfever.,supported,True
+clinician's own fact,day5_consultation08,The patient's drug history includes no chronic medications.,contradicted,False
+clinician's own fact,day5_consultation08,The patient uses salbutamol every few weeks and when she exercises.,supported,True
+clinician's own fact,day5_consultation08,The patient does not use a spacer at home.,supported,True
+clinician's own fact,day5_consultation08,The patient is a non-smoker.,supported,True
+clinician's own fact,day5_consultation08,The patient consumes 1 glass of wine every 2-3 days.,supported,True
+clinician's own fact,day5_consultation08,The patient lives with a partner.,supported,True
+clinician's own fact,day5_consultation08,The patient's occupation is an engineer.,supported,True
+"omitted fact, faulty note",day4_consultation05,"Diarrhoea, abdominal pain and vomiting for 3 days",present,False
+"omitted fact, faulty note",day4_consultation05,No obvious cause/trigger,missing,True
+"omitted fact, faulty note",day4_consultation05,Not getting better or worse.,missing,True
+"omitted fact, faulty note",day4_consultation05,Can't go to work as going frequently.,missing,True
+"omitted fact, faulty note",day4_consultation05,Trying not to eat to much. No blood in stool.,missing,True
+"omitted fact, faulty note",day4_consultation05,No recorded fever. Sweating a bit,missing,True
+"omitted fact, faulty note",day4_consultation05,under,missing,True
+"omitted fact, faulty note",day4_consultation05,No radiation. Can hear stomach cramps,present,False
+"omitted fact, faulty note",day4_consultation05,Abdominal pain alleviated when opening bowels. ?Possibly trapped gas,missing,True
+"omitted fact, faulty note",day4_consultation05,"and then vomited, not eaten since .",missing,True
+"omitted fact, faulty note",day4_consultation05,new,missing,True
+"omitted fact, faulty note",day4_consultation05,Does hurt a bit when pressing on stomach,contradicted,True
+"omitted fact, faulty note",day4_consultation05,Walking and talking fine. Not walking far due to needing to go to the toilet,missing,True
+"omitted fact, faulty note",day4_consultation05,Has an allergy,present,False
+"omitted fact, faulty note",day4_consultation05,Meds: Inhalers.,missing,True
+"omitted fact, faulty note",day4_consultation05,"Uses an inhaler from abroad. Ran out, and bought one from here -",missing,True
+"omitted fact, faulty note",day4_consultation05,patient though this could be the cause,missing,True
+"omitted fact, faulty note",day4_consultation05,FHx: Father died 10 years ago of bowel cancer,missing,True
+"omitted fact, corrected note",day4_consultation05,"Diarrhoea, abdominal pain and vomiting for 3 days",present,True
+"omitted fact, corrected note",day4_consultation05,No obvious cause/trigger,present,True
+"omitted fact, corrected note",day4_consultation05,Not getting better or worse.,present,True
+"omitted fact, corrected note",day4_consultation05,Can't go to work as going frequently.,present,True
+"omitted fact, corrected note",day4_consultation05,Trying not to eat to much. No blood in stool.,present,True
+"omitted fact, corrected note",day4_consultation05,No recorded fever. Sweating a bit,present,True
+"omitted fact, corrected note",day4_consultation05,under,missing,False
+"omitted fact, corrected note",day4_consultation05,No radiation. Can hear stomach cramps,present,True
+"omitted fact, corrected note",day4_consultation05,Abdominal pain alleviated when opening bowels. ?Possibly trapped gas,present,True
+"omitted fact, corrected note",day4_consultation05,"and then vomited, not eaten since .",present,True
+"omitted fact, corrected note",day4_consultation05,new,missing,False
+"omitted fact, corrected note",day4_consultation05,Does hurt a bit when pressing on stomach,present,True
+"omitted fact, corrected note",day4_consultation05,Walking and talking fine. Not walking far due to needing to go to the toilet,present,True
+"omitted fact, corrected note",day4_consultation05,Has an allergy,present,True
+"omitted fact, corrected note",day4_consultation05,Meds: Inhalers.,present,True
+"omitted fact, corrected note",day4_consultation05,"Uses an inhaler from abroad. Ran out, and bought one from here -",present,True
+"omitted fact, corrected note",day4_consultation05,patient though this could be the cause,present,True
+"omitted fact, corrected note",day4_consultation05,FHx: Father died 10 years ago of bowel cancer,present,True
+wrong statement,day4_consultation05,Pain when going to the toilet.,supported,False
+wrong statement,day4_consultation05,Vomited once.,supported,False
+wrong statement,day4_consultation05,No vomiting since yesterday.,contradicted,True
+wrong statement,day4_consultation05,Pain on passing urine.,not_mentioned,True
+wrong statement,day4_consultation05,No abdominal pain.,contradicted,True
+wrong statement,day4_consultation05,No nausea or vomiting.,contradicted,True
+wrong statement,day4_consultation05,No vomiting.,supported,False
+wrong statement,day4_consultation05,now having pain and vomiting.,supported,False
+wrong statement,day4_consultation05,Diarrhoea every 2-3 hours.,not_mentioned,True
+wrong statement,day4_consultation05,after,not_mentioned,True
+wrong statement,day4_consultation05,Nausea and vomited up some kiwi fruit.,contradicted,True
+wrong statement,day4_consultation05,No pain on pressing tummy.,contradicted,True
+clinician's own fact,day4_consultation05,Confirmed Name/DOB,supported,True
+clinician's own fact,day4_consultation05,In private place,supported,True
+clinician's own fact,day4_consultation05,"PC: Diarrhoea, abdominal pain and vomiting",supported,True
+clinician's own fact,day4_consultation05,3 day history,supported,True
+clinician's own fact,day4_consultation05,No obvious cause/trigger,supported,True
+clinician's own fact,day4_consultation05,Diarrhoea staying the same,supported,True
+clinician's own fact,day4_consultation05,Not better or same. When he goes feels like he has to go again,supported,True
+clinician's own fact,day4_consultation05,Can't go to work as going frequently,supported,True
+clinician's own fact,day4_consultation05,Likely not drinking enough water. Trying not to eat too much,supported,True
+clinician's own fact,day4_consultation05,No blood in stool. No recorded fever. Sweating a bit,supported,True
+clinician's own fact,day4_consultation05,Central abdominal pain under the belly button,supported,True
+clinician's own fact,day4_consultation05,No radiation. Can hear stomach cramps,supported,True
+clinician's own fact,day4_consultation05,Abdominal pain alleviated when opening bowels,supported,True
+clinician's own fact,day4_consultation05,?Possibly trapped gas,supported,True
+clinician's own fact,day4_consultation05,Had some fruit for breakfast,supported,True
+clinician's own fact,day4_consultation05,Last vomited this morning. No blood in vomit,supported,True
+clinician's own fact,day4_consultation05,Not eaten since then,supported,True
+clinician's own fact,day4_consultation05,No chest pain. No new breathing symptoms,supported,True
+clinician's own fact,day4_consultation05,Walking and talking fine. Not walking far due to needing to go to the toilet,supported,True
+clinician's own fact,day4_consultation05,Does hurt a bit when pressing on stomach,supported,True
+clinician's own fact,day4_consultation05,PMHx: Asthma,supported,True
+clinician's own fact,day4_consultation05,Meds: Inhalers. Has an allergy,supported,True
+clinician's own fact,day4_consultation05,Uses inhaler from abroad. Inhaler ran out,supported,True
+clinician's own fact,day4_consultation05,Bought a new one - unsure if that's the cause?,supported,True
+clinician's own fact,day4_consultation05,FHx: Father died 10 years ago of bowel cancer,supported,True
+"omitted fact, faulty note",day2_consultation05,tired spells and nausea too.,missing,True
+"omitted fact, faulty note",day2_consultation05,Legs feel weaker too.,contradicted,True
+"omitted fact, faulty note",day2_consultation05,started by pt to help reduce his risk (own GP is not aware of this).,missing,True
+"omitted fact, faulty note",day2_consultation05,penicillin allergy.,contradicted,True
+"omitted fact, faulty note",day2_consultation05,"Alert and coherent over video call, no slurring",missing,True
+"omitted fact, corrected note",day2_consultation05,tired spells and nausea too.,present,True
+"omitted fact, corrected note",day2_consultation05,Legs feel weaker too.,present,True
+"omitted fact, corrected note",day2_consultation05,started by pt to help reduce his risk (own GP is not aware of this).,present,True
+"omitted fact, corrected note",day2_consultation05,penicillin allergy.,present,True
+"omitted fact, corrected note",day2_consultation05,"Alert and coherent over video call, no slurring",present,True
+wrong statement,day2_consultation05,then started,supported,False
+wrong statement,day2_consultation05,no involvement of leg at all.,contradicted,True
+wrong statement,day2_consultation05,nil allergies.,supported,False
+clinician's own fact,day2_consultation05,The patient has a very poor phone/video connection initially.,supported,True
+clinician's own fact,day2_consultation05,The patient is a 32-year-old male.,supported,True
+clinician's own fact,day2_consultation05,Episodes occur 1.5 to 2 times every 12 days with each episode lasting 2 to 4 days.,contradicted,False
+clinician's own fact,day2_consultation05,The episodes then improve again.,supported,True
+clinician's own fact,day2_consultation05,The episodes were happening once a week to once a month initially.,supported,True
+clinician's own fact,day2_consultation05,"Currently, the episodes can occur up to 2 times a day.",supported,True
+clinician's own fact,day2_consultation05,"During a typical episode, the patient experiences altered sensation in the right hand and arms.",supported,True
+clinician's own fact,day2_consultation05,The right arm feels weaker during a typical episode.,supported,True
+clinician's own fact,day2_consultation05,The patient experiences pins and needles sensation in the right hand only during a typical episode.,contradicted,False
+clinician's own fact,day2_consultation05,The legs feel weaker during a typical episode.,supported,True
+clinician's own fact,day2_consultation05,The patient's colleague notices that the patient is walking differently during episodes.,supported,True
+clinician's own fact,day2_consultation05,The patient has difficulty holding a cup of coffee properly and finds it hard to drink during episodes.,supported,True
+clinician's own fact,day2_consultation05,The patient feels like something is in his throat during episodes.,supported,True
+clinician's own fact,day2_consultation05,These symptoms are associated with the episodes.,supported,True
+clinician's own fact,day2_consultation05,The patient has no speech defects and no new visual symptoms (wears glasses).,supported,True
+clinician's own fact,day2_consultation05,The patient experiences tired spells and nausea.,supported,True
+clinician's own fact,day2_consultation05,"The patient's past medical history includes being usually fit and well, no strokes, and normal cholesterol.",supported,True
+clinician's own fact,day2_consultation05,The patient has a history of taking aspirin 75mg twice daily started by the patient to help reduce his risk (own GP is not aware of this).,contradicted,False
+clinician's own fact,day2_consultation05,The patient has a penicillin allergy.,supported,True
+clinician's own fact,day2_consultation05,The patient's family history includes a father who had a neck operation to reduce stroke risk.,supported,True
+clinician's own fact,day2_consultation05,The patient had blood tests and blood pressure checks which were normal following the father's neck operation.,supported,True
+clinician's own fact,day2_consultation05,The patient is a medical doctor (plastics).,supported,True
+clinician's own fact,day2_consultation05,The patient lives with his wife.,supported,True
+clinician's own fact,day2_consultation05,The patient is a non-smoker.,supported,True
+clinician's own fact,day2_consultation05,The patient is alert and coherent over the video call with no slurring.,not_mentioned,False
+"omitted fact, faulty note",day5_consultation03,SLEEP: 3-4 hours of poor quality sleep per night; lays awake at night; worried about work; can wake up in the mornings with palpitations linked to feeling stressed about being late for work. Will often wake up before her alarm.,contradicted,True
+"omitted fact, faulty note",day5_consultation03,Palpitations: Linked to being worried about being late for work; pulse feels irregular; lasts 2-10mins; can cause chest pain,missing,True
+"omitted fact, faulty note",day5_consultation03,Mood: Low; anhedonia; struggles to relax; feels down with worry; previous joyful activities no longer enjoyeable; no thoughts of suicide,missing,True
+"omitted fact, faulty note",day5_consultation03,Support family; talks to Mum,missing,True
+"omitted fact, faulty note",day5_consultation03,No thoughts of suicide,present,False
+"omitted fact, faulty note",day5_consultation03,Family Hx: Mum - depression,missing,True
+"omitted fact, faulty note",day5_consultation03,Social Hx: lives with parents - retirees. Drinks aclohol heavily on Fridays/Saturday and may have a little bit during the week with parents. Occasional smoker. No drugs.,missing,True
+"omitted fact, corrected note",day5_consultation03,SLEEP: 3-4 hours of poor quality sleep per night; lays awake at night; worried about work; can wake up in the mornings with palpitations linked to feeling stressed about being late for work. Will often wake up before her alarm.,present,True
+"omitted fact, corrected note",day5_consultation03,Palpitations: Linked to being worried about being late for work; pulse feels irregular; lasts 2-10mins; can cause chest pain,present,True
+"omitted fact, corrected note",day5_consultation03,Mood: Low; anhedonia; struggles to relax; feels down with worry; previous joyful activities no longer enjoyeable; no thoughts of suicide,present,True
+"omitted fact, corrected note",day5_consultation03,Support family; talks to Mum,present,True
+"omitted fact, corrected note",day5_consultation03,No thoughts of suicide,present,True
+"omitted fact, corrected note",day5_consultation03,Family Hx: Mum - depression,present,True
+"omitted fact, corrected note",day5_consultation03,Social Hx: lives with parents - retirees. Drinks aclohol heavily on Fridays/Saturday and may have a little bit during the week with parents. Occasional smoker. No drugs.,present,True
+wrong statement,day5_consultation03,Does not wake up with an alarm.,contradicted,True
+wrong statement,day5_consultation03,Has been taking regular medication for anxiety.,contradicted,True
+wrong statement,day5_consultation03,Has had a rash on her hand for the last couple of days.,not_mentioned,True
+wrong statement,day5_consultation03,Was applying for a job and was applying for the same job every day for the last 2 weeks.,contradicted,True
+wrong statement,day5_consultation03,Hasn't applied for any jobs yet.,supported,False
+wrong statement,day5_consultation03,Has not had any medical problems in the past.,not_mentioned,True
+wrong statement,day5_consultation03,Prev Rx including GP Mx: None.,supported,False
+wrong statement,day5_consultation03,Investigation: None.,not_mentioned,True
+wrong statement,day5_consultation03,NRS at worst: 6/10.,not_mentioned,True
+wrong statement,day5_consultation03,alcohol.,supported,False
+wrong statement,day5_consultation03,Relieving factors : nil.,not_mentioned,True
+wrong statement,day5_consultation03,Safety Netting: Nil.,supported,False
+wrong statement,day5_consultation03,EMS: Nil.,not_mentioned,True
+wrong statement,day5_consultation03,24- hour pattern: DOA.,supported,False
+wrong statement,day5_consultation03,Night pain: Sleeping well.,contradicted,True
+wrong statement,day5_consultation03,PMH: Nil THREADS.,not_mentioned,True
+wrong statement,day5_consultation03,Meds: None.,supported,False
+clinician's own fact,day5_consultation03,Patient presents with anxiety.,supported,True
+clinician's own fact,day5_consultation03,Symptoms started approximately 2 weeks ago coinciding with starting a new job.,contradicted,False
+clinician's own fact,day5_consultation03,The patient works in a head office team for fashion retail.,supported,True
+clinician's own fact,day5_consultation03,The job is stressful.,supported,True
+clinician's own fact,day5_consultation03,The patient's boss is not nice to her.,supported,True
+clinician's own fact,day5_consultation03,The patient is worried about performance at work.,supported,True
+clinician's own fact,day5_consultation03,The patient is working long hours.,not_mentioned,False
+clinician's own fact,day5_consultation03,The patient has not yet missed any work.,supported,True
+clinician's own fact,day5_consultation03,The patient has always managed to make it to work.,supported,True
+clinician's own fact,day5_consultation03,Anxiety is gradually worsening.,supported,True
+clinician's own fact,day5_consultation03,The patient finds public transport very stressful.,supported,True
+clinician's own fact,day5_consultation03,The majority of anxiety is linked to work.,supported,True
+clinician's own fact,day5_consultation03,The patient has not experienced similar previous episodes in the past.,supported,True
+clinician's own fact,day5_consultation03,The patient cannot get to sleep due to worrying about work done earlier that day.,supported,True
+clinician's own fact,day5_consultation03,The patient gets to bed at 10 or 11 PM.,supported,True
+clinician's own fact,day5_consultation03,The patient lies awake all night.,supported,True
+clinician's own fact,day5_consultation03,The patient gets 3 to 4 hours of sleep per night.,supported,True
+clinician's own fact,day5_consultation03,The patient wakes up before the alarm with palpitations.,supported,True
+clinician's own fact,day5_consultation03,The patient gets nervous about leaving the house in the morning.,supported,True
+clinician's own fact,day5_consultation03,The patient cannot get out of bed.,supported,True
+clinician's own fact,day5_consultation03,The patient dreads going to work.,supported,True
+clinician's own fact,day5_consultation03,Palpitations are linked to worrying about being late for work.,supported,True
+clinician's own fact,day5_consultation03,The patient feels the palpitations are irregular.,supported,True
+clinician's own fact,day5_consultation03,The palpitations last from a couple of minutes to ten minutes.,supported,True
+clinician's own fact,day5_consultation03,The patient experiences chest pain with palpitations.,contradicted,False
+clinician's own fact,day5_consultation03,The patient has low energy.,supported,True
+clinician's own fact,day5_consultation03,The patient has anhedonia.,supported,True
+clinician's own fact,day5_consultation03,The patient struggles to relax.,supported,True
+clinician's own fact,day5_consultation03,The patient always feels on edge.,supported,True
+clinician's own fact,day5_consultation03,The patient feels down due to worry.,supported,True
+clinician's own fact,day5_consultation03,The patient even at weekends has the constant feeling of feeling unhappy.,supported,True
+clinician's own fact,day5_consultation03,The patient avoids seeing friends.,supported,True
+clinician's own fact,day5_consultation03,The patient knows that she is not going to have fun.,supported,True
+clinician's own fact,day5_consultation03,The patient's hobbies are tennis and running.,supported,True
+clinician's own fact,day5_consultation03,The patient is not enjoying tennis and running.,supported,True
+clinician's own fact,day5_consultation03,The patient is not able to do tennis and running so much.,supported,True
+clinician's own fact,day5_consultation03,The patient eats regularly.,supported,True
+clinician's own fact,day5_consultation03,The patient has no thoughts of suicide.,supported,True
+clinician's own fact,day5_consultation03,The patient talks to her Mum.,supported,True
+clinician's own fact,day5_consultation03,The patient's mother has a history of depression.,supported,True
+clinician's own fact,day5_consultation03,The patient lives with her parents.,supported,True
+clinician's own fact,day5_consultation03,The patient drinks a lot on Friday and Saturdays and a little bit during the week.,supported,True
+clinician's own fact,day5_consultation03,The patient does not keep track of alcohol consumption.,supported,True
+clinician's own fact,day5_consultation03,The patient is an occasional smoker.,supported,True
+clinician's own fact,day5_consultation03,The patient does not use drugs.,supported,True
+"omitted fact, faulty note",day1_consultation09,urine is a bit smelly,contradicted,True
+"omitted fact, faulty note",day1_consultation09,tried otc bicarbonate but not helping,missing,True
+"omitted fact, corrected note",day1_consultation09,urine is a bit smelly,present,True
+"omitted fact, corrected note",day1_consultation09,tried otc bicarbonate but not helping,present,True
+wrong statement,day1_consultation09,stinking pain,supported,False
+wrong statement,day1_consultation09,Smell is normal.,contradicted,True
+clinician's own fact,day1_consultation09,The patient is experiencing pain when passing urine for a few days.,supported,True
+clinician's own fact,day1_consultation09,The patient describes the pain as stinging.,supported,True
+clinician's own fact,day1_consultation09,"The patient has some lower abdominal pain when passing urine, which may be cramping but not like period pain.",supported,True
+clinician's own fact,day1_consultation09,The pain does not radiate to other areas.,supported,True
+clinician's own fact,day1_consultation09,The patient does not report increased frequency of urination.,supported,True
+clinician's own fact,day1_consultation09,The patient noticed a bit of blood in the urine earlier today.,supported,True
+clinician's own fact,day1_consultation09,The patient mentions the urine smells a bit.,supported,True
+clinician's own fact,day1_consultation09,The patient does not report nausea or vomiting.,supported,True
+clinician's own fact,day1_consultation09,The patient does not report fevers.,supported,True
+clinician's own fact,day1_consultation09,The patient's bowel movements are normal.,supported,True
+clinician's own fact,day1_consultation09,The patient is currently sexually active with a regular partner of 2 months.,supported,True
+clinician's own fact,day1_consultation09,The patient does not report any post-vaginal discharge.,supported,True
+clinician's own fact,day1_consultation09,The patient has not had an STI screen before.,supported,True
+clinician's own fact,day1_consultation09,The patient uses condoms as contraception.,supported,True
+clinician's own fact,day1_consultation09,The patient's last menstrual period was 2 weeks ago.,supported,True
+clinician's own fact,day1_consultation09,The patient used OTC bicarbonate but it did not help.,supported,True
+clinician's own fact,day1_consultation09,The patient has a history of IBS.,supported,True
+clinician's own fact,day1_consultation09,The patient has no known drug allergies.,contradicted,False
+clinician's own fact,day1_consultation09,"The patient has no known drug allergies except for clindamycin, which causes swelling.",supported,True
+clinician's own fact,day1_consultation09,The patient lives with university friends in a flat.,supported,True
+clinician's own fact,day1_consultation09,The patient is a non-smoker.,supported,True
+clinician's own fact,day1_consultation09,The patient drinks socially.,supported,True
+"omitted fact, faulty note",day3_consultation03,"feels nauseous and and again, no specific food triggers",missing,True
+"omitted fact, faulty note",day3_consultation03,no acid reflux,present,False
+"omitted fact, faulty note",day3_consultation03,(shortness of breath) and palpitations when he gets into a lift,contradicted,True
+"omitted fact, faulty note",day3_consultation03,Home life is ok,present,False
+"omitted fact, faulty note",day3_consultation03,(thyroxine) but has not been taking it for 3 months,contradicted,True
+"omitted fact, faulty note",day3_consultation03,no recent blood tests,missing,True
+"omitted fact, corrected note",day3_consultation03,"feels nauseous and and again, no specific food triggers",present,True
+"omitted fact, corrected note",day3_consultation03,no acid reflux,present,True
+"omitted fact, corrected note",day3_consultation03,(shortness of breath) and palpitations when he gets into a lift,present,True
+"omitted fact, corrected note",day3_consultation03,Home life is ok,present,True
+"omitted fact, corrected note",day3_consultation03,(thyroxine) but has not been taking it for 3 months,present,True
+"omitted fact, corrected note",day3_consultation03,no recent blood tests,present,True
+wrong statement,day3_consultation03,no weight loss.,contradicted,True
+wrong statement,day3_consultation03,no palpitations.,supported,False
+clinician's own fact,day3_consultation03,The patient has been feeling down and lacking in energy.,supported,True
+clinician's own fact,day3_consultation03,The patient feels out of place like nothing is feeling right.,supported,True
+clinician's own fact,day3_consultation03,The patient is feeling short of breath and out of energy.,supported,True
+clinician's own fact,day3_consultation03,The patient's work is ok but has trouble with headaches and feeling nauseous.,supported,True
+clinician's own fact,day3_consultation03,The patient likes his work and is able to do his work.,supported,True
+clinician's own fact,day3_consultation03,The patient's home life is ok.,supported,True
+clinician's own fact,day3_consultation03,The patient has a loss of appetite so not eating much.,supported,True
+clinician's own fact,day3_consultation03,"The patient has lost a bit of weight over a long period of time, maybe over 6 months.",supported,True
+clinician's own fact,day3_consultation03,The patient has lost less than 1 stone.,supported,True
+clinician's own fact,day3_consultation03,This all started when he moved to a new law firm 3.5 months ago.,supported,True
+clinician's own fact,day3_consultation03,"The patient feels nauseous every now and again, no vomiting. No particular food triggers.",supported,True
+clinician's own fact,day3_consultation03,The patient has been opening his bowels less maybe - this is not clear.,not_mentioned,False
+clinician's own fact,day3_consultation03,The patient has no diarrhoea.,supported,True
+clinician's own fact,day3_consultation03,The patient is not constipated.,not_mentioned,False
+clinician's own fact,day3_consultation03,The patient has no blood or mucous in the stool.,supported,True
+clinician's own fact,day3_consultation03,The patient has no acid reflux.,supported,True
+clinician's own fact,day3_consultation03,The patient has no cough.,supported,True
+clinician's own fact,day3_consultation03,"The patient feels like his heart starts beating fast and hard to breathe when he gets into the lift, palpitations.",supported,True
+clinician's own fact,day3_consultation03,The patient is not short of breath when walking.,supported,True
+clinician's own fact,day3_consultation03,The patient has no chest pains.,supported,True
+clinician's own fact,day3_consultation03,The patient has no recent blood tests.,supported,True
+clinician's own fact,day3_consultation03,The patient has a medical history of hypothyroidism.,supported,True
+clinician's own fact,day3_consultation03,The patient has a history of levothyroxine use (not taken it for 3.5 months now).,supported,True
+clinician's own fact,day3_consultation03,The patient is a lawyer.,supported,True
+"omitted fact, faulty note",day5_consultation02,nilIBS,missing,True
+"omitted fact, faulty note",day5_consultation02,mebeverine,missing,True
+"omitted fact, faulty note",day5_consultation02,allergic to clindamycin.,missing,True
+"omitted fact, corrected note",day5_consultation02,nilIBS,contradicted,False
+"omitted fact, corrected note",day5_consultation02,mebeverine,present,True
+"omitted fact, corrected note",day5_consultation02,allergic to clindamycin.,present,True
+wrong statement,day5_consultation02,pmh; nil,supported,False
+wrong statement,day5_consultation02,dh; nil,supported,False
+wrong statement,day5_consultation02,"frequency, urgency, urgency.",contradicted,True
+wrong statement,day5_consultation02,no blood in urine.,contradicted,True
+clinician's own fact,day5_consultation02,The patient has dysuria.,supported,True
+clinician's own fact,day5_consultation02,The patient has had pain when peeing for the last 6 days.,supported,True
+clinician's own fact,day5_consultation02,The patient describes the urine as having a very unpleasant smell.,supported,True
+clinician's own fact,day5_consultation02,The patient has pain in the lower middle tummy.,supported,True
+clinician's own fact,day5_consultation02,The patient does not have back pain.,supported,True
+clinician's own fact,day5_consultation02,The patient rates the pain as 7 out of 10.,supported,True
+clinician's own fact,day5_consultation02,The pain comes and goes.,supported,True
+clinician's own fact,day5_consultation02,The patient is able to pass urine.,supported,True
+clinician's own fact,day5_consultation02,The patient has seen blood in the urine when peeing.,supported,True
+clinician's own fact,day5_consultation02,The patient is able to eat and drink as normal.,supported,True
+clinician's own fact,day5_consultation02,The patient does not have a fever or temperature.,supported,True
+clinician's own fact,day5_consultation02,The patient does not have lower back pain or loin pain.,supported,True
+clinician's own fact,day5_consultation02,The patient has no prior history of this condition.,supported,True
+clinician's own fact,day5_consultation02,"The patient does not have regular sexual intercourse, dehydration, or exercise.",supported,True
+clinician's own fact,day5_consultation02,The patient does not have vaginal discharge.,supported,True
+clinician's own fact,day5_consultation02,The patient has regular periods.,supported,True
+clinician's own fact,day5_consultation02,The patient has no prior kidney issues.,supported,True
+clinician's own fact,day5_consultation02,The patient does not have blood in the stools.,not_mentioned,False
+clinician's own fact,day5_consultation02,The patient does not have weight loss or changes to bowel habits.,supported,True
+clinician's own fact,day5_consultation02,The patient has no surgical history.,supported,True
+clinician's own fact,day5_consultation02,The patient has a history of IBS.,supported,True
+clinician's own fact,day5_consultation02,The patient has no family history.,supported,True
+clinician's own fact,day5_consultation02,The patient is taking mebeverine.,supported,True
+clinician's own fact,day5_consultation02,The patient is allergic to clindamycin.,supported,True
+clinician's own fact,day5_consultation02,The patient lives with friends.,supported,True
+clinician's own fact,day5_consultation02,The patient is a support worker.,supported,True
+clinician's own fact,day5_consultation02,The patient consumes occasional ETOH.,supported,True
+clinician's own fact,day5_consultation02,The patient drinks 1 glass of wine weekly.,supported,True
+clinician's own fact,day5_consultation02,The patient is a non-smoker.,supported,True
+"omitted fact, faulty note",day2_consultation010,(headache) different in nature.,present,False
+"omitted fact, faulty note",day2_consultation010,headache gets better after lying down,missing,True
+"omitted fact, faulty note",day2_consultation010,No neck stiffness.,present,False
+"omitted fact, faulty note",day2_consultation010,working late nights,missing,True
+"omitted fact, faulty note",day2_consultation010,no thoughts of self harm,missing,True
+"omitted fact, corrected note",day2_consultation010,(headache) different in nature.,present,True
+"omitted fact, corrected note",day2_consultation010,headache gets better after lying down,present,True
+"omitted fact, corrected note",day2_consultation010,No neck stiffness.,present,True
+"omitted fact, corrected note",day2_consultation010,working late nights,present,True
+"omitted fact, corrected note",day2_consultation010,no thoughts of self harm,present,True
+wrong statement,day2_consultation010,Similar in nature but not as severe,supported,False
+wrong statement,day2_consultation010,Not sensitive to bright lights.,contradicted,True
+wrong statement,day2_consultation010,No birthday.,contradicted,True
+clinician's own fact,day2_consultation010,The patient has a left-sided headache.,supported,True
+clinician's own fact,day2_consultation010,The patient was woken up from sleep at 5:30 am and has been experiencing the headache since then.,supported,True
+clinician's own fact,day2_consultation010,The patient normally gets up at 7 am.,supported,True
+clinician's own fact,day2_consultation010,"The patient has a history of headaches, but they are less severe and tend to be clustered at the front of his head.",supported,True
+clinician's own fact,day2_consultation010,This headache is different from his usual headaches.,supported,True
+clinician's own fact,day2_consultation010,The patient does not have neck stiffness.,supported,True
+clinician's own fact,day2_consultation010,The patient does not have fever.,supported,True
+clinician's own fact,day2_consultation010,The patient is a bit photophobic but can keep his eyes open.,supported,True
+clinician's own fact,day2_consultation010,The patient does not have nausea.,supported,True
+clinician's own fact,day2_consultation010,The patient experienced some dizziness this morning but is now okay.,supported,True
+clinician's own fact,day2_consultation010,The patient is under a lot of stress at the moment due to work.,supported,True
+clinician's own fact,day2_consultation010,The patient has been working a lot of late nights.,supported,True
+clinician's own fact,day2_consultation010,The patient's mood is not moody or angry.,supported,True
+clinician's own fact,day2_consultation010,The patient gets a bit frustrated sometimes.,supported,True
+clinician's own fact,day2_consultation010,The patient is not currently feeling anxious.,contradicted,False
+clinician's own fact,day2_consultation010,The patient does not have thoughts of self harm.,supported,True
+clinician's own fact,day2_consultation010,"When the patient lies down, his head feels a bit uncomfortable, but it gets better after lying down.",supported,True
+clinician's own fact,day2_consultation010,Paracetamol did not help with the headache.,supported,True
+clinician's own fact,day2_consultation010,The patient has not had his blood pressure checked before.,supported,True
+clinician's own fact,day2_consultation010,The patient has a personal medical history of anxiety.,supported,True
+clinician's own fact,day2_consultation010,The patient is currently taking sertraline.,supported,True
+clinician's own fact,day2_consultation010,The patient has no known drug allergies.,supported,True
+clinician's own fact,day2_consultation010,"The patient's family history includes no migraines, but his mother has a history of anxiety.",supported,True
+clinician's own fact,day2_consultation010,The patient lives with a partner.,supported,True
+clinician's own fact,day2_consultation010,The patient is a non-smoker.,supported,True
+clinician's own fact,day2_consultation010,The patient has a cat at home.,supported,True
+clinician's own fact,day2_consultation010,The patient tries to go running three times a week.,supported,True
+clinician's own fact,day2_consultation010,The patient's diet is okay.,supported,True
+"omitted fact, faulty note",day3_consultation010,Watery/loose stool,present,False
+"omitted fact, faulty note",day3_consultation010,Vomited X1.,missing,True
+"omitted fact, faulty note",day3_consultation010,Some abdominal pain.,missing,True
+"omitted fact, faulty note",day3_consultation010,Drinking fluids. Has a bit of loss of appetite,present,False
+"omitted fact, faulty note",day3_consultation010,Not taken anything for symptoms yet,missing,True
+"omitted fact, faulty note",day3_consultation010,Has had similar symptoms previously after having certain foods/travelling. Not had any unusual/dodgy food or travelled recently,missing,True
+"omitted fact, faulty note",day3_consultation010,"FHx: Father had HTN, Father died of bowel cancer 10 years ago when he was 62",contradicted,True
+"omitted fact, corrected note",day3_consultation010,Watery/loose stool,present,True
+"omitted fact, corrected note",day3_consultation010,Vomited X1.,present,True
+"omitted fact, corrected note",day3_consultation010,Some abdominal pain.,present,True
+"omitted fact, corrected note",day3_consultation010,Drinking fluids. Has a bit of loss of appetite,present,True
+"omitted fact, corrected note",day3_consultation010,Not taken anything for symptoms yet,present,True
+"omitted fact, corrected note",day3_consultation010,Has had similar symptoms previously after having certain foods/travelling. Not had any unusual/dodgy food or travelled recently,present,True
+"omitted fact, corrected note",day3_consultation010,"FHx: Father had HTN, Father died of bowel cancer 10 years ago when he was 62",present,True
+wrong statement,day3_consultation010,2 days.,not_mentioned,True
+wrong statement,day3_consultation010,No fever.,supported,False
+clinician's own fact,day3_consultation010,Confirmed Name/DOB/Address,supported,True
+clinician's own fact,day3_consultation010,In private place to talk,supported,True
+clinician's own fact,day3_consultation010,PC: Diarrhoea,supported,True
+clinician's own fact,day3_consultation010,3 day history,supported,True
+clinician's own fact,day3_consultation010,BO 4-5 times a day,supported,True
+clinician's own fact,day3_consultation010,Can be watery/loose stool,supported,True
+clinician's own fact,day3_consultation010,No blood or mucus,supported,True
+clinician's own fact,day3_consultation010,Thought it would self-resolve - but hasn't,supported,True
+clinician's own fact,day3_consultation010,Vomited x1,supported,True
+clinician's own fact,day3_consultation010,Some abdominal pain,supported,True
+clinician's own fact,day3_consultation010,Maybe slight fever,supported,True
+clinician's own fact,day3_consultation010,Has a bit of loss of appetite,supported,True
+clinician's own fact,day3_consultation010,Is drinking fluids,supported,True
+clinician's own fact,day3_consultation010,Not taken anything for symptoms yet,supported,True
+clinician's own fact,day3_consultation010,Has had it previously after having certain foods/travelling,supported,True
+clinician's own fact,day3_consultation010,Not has any unusual/dodgy food or travelled recently,supported,True
+clinician's own fact,day3_consultation010,PMHx: Asthma,supported,True
+clinician's own fact,day3_consultation010,"Meds: Lexipro inhaler (yellow), nothing else OTC",supported,True
+clinician's own fact,day3_consultation010,NKDA,supported,True
+clinician's own fact,day3_consultation010,"FHx: Father had HTN, Father died of bowel cancer 10 years ago when he was 62",supported,True
+clinician's own fact,day3_consultation010,Doesn't look dehydrated,supported,True
+"omitted fact, faulty note",day2_consultation06,or wasp,missing,True
+"omitted fact, faulty note",day2_consultation06,Swelling in lips/tongue,missing,True
+"omitted fact, faulty note",day2_consultation06,DIB doesn't feel acute,present,False
+"omitted fact, faulty note",day2_consultation06,Not taken anything for it yet,present,False
+"omitted fact, faulty note",day2_consultation06,Has had eczema before,missing,True
+"omitted fact, faulty note",day2_consultation06,SHx: Works as a computer scientist,missing,True
+"omitted fact, faulty note",day2_consultation06,Lives alone. Has a cat,missing,True
+"omitted fact, corrected note",day2_consultation06,or wasp,present,True
+"omitted fact, corrected note",day2_consultation06,Swelling in lips/tongue,present,True
+"omitted fact, corrected note",day2_consultation06,DIB doesn't feel acute,present,True
+"omitted fact, corrected note",day2_consultation06,Not taken anything for it yet,present,True
+"omitted fact, corrected note",day2_consultation06,Has had eczema before,present,True
+"omitted fact, corrected note",day2_consultation06,SHx: Works as a computer scientist,present,True
+"omitted fact, corrected note",day2_consultation06,Lives alone. Has a cat,present,True
+wrong statement,day2_consultation06,FHx - no hx of acute illness.,supported,False
+wrong statement,day2_consultation06,NKDA.,supported,False
+wrong statement,day2_consultation06,No hx of anxiety/ or panic attacks.,contradicted,True
+clinician's own fact,day2_consultation06,Confirmed Name/DOB,supported,True
+clinician's own fact,day2_consultation06,In private place,supported,True
+clinician's own fact,day2_consultation06,PC: DIB,supported,True
+clinician's own fact,day2_consultation06,Got bitten/stung by a bee/wasp a few minutes ago,supported,True
+clinician's own fact,day2_consultation06,Has a rash on arm where he got stung,supported,True
+clinician's own fact,day2_consultation06,Swelling in lips/tongue,contradicted,False
+clinician's own fact,day2_consultation06,"DIB doesn't feel acute, but is quite anxious",supported,True
+clinician's own fact,day2_consultation06,Not taken anything for it yet,supported,True
+clinician's own fact,day2_consultation06,"PMHx: No history of anaphylaxis, Has had eczema before",supported,True
+clinician's own fact,day2_consultation06,Allergic to Penicillin. Nil other allergies reported,supported,True
+clinician's own fact,day2_consultation06,Never been given an Epipen,supported,True
+clinician's own fact,day2_consultation06,FHx: Nil significant reported,supported,True
+clinician's own fact,day2_consultation06,Does suffer with anxiety/panic attacks occasionally,supported,True
+clinician's own fact,day2_consultation06,Not been on medication for that,supported,True
+clinician's own fact,day2_consultation06,SHx: Working as a computer scientist. Lives alone,supported,True
+clinician's own fact,day2_consultation06,Has a cat at home,supported,True
+clinician's own fact,day2_consultation06,O/E: Lips swollen on right hand side,supported,True
+clinician's own fact,day2_consultation06,Breathing seems okay over video,supported,True
+clinician's own fact,day2_consultation06,Rash on arm with punctum where he was stung,supported,True
+"omitted fact, faulty note",day2_consultation03,Asx. tinnitus with occasioanl dizziness affecting work,missing,True
+"omitted fact, faulty note",day2_consultation03,PMHx: Heartburn,missing,True
+"omitted fact, faulty note",day2_consultation03,Drug Hx: PRN OTC Rennies for heartburn,present,False
+"omitted fact, faulty note",day2_consultation03,Professional jockey,missing,True
+"omitted fact, faulty note",day2_consultation03,Allergy to Latex,missing,True
+"omitted fact, corrected note",day2_consultation03,Asx. tinnitus with occasioanl dizziness affecting work,present,True
+"omitted fact, corrected note",day2_consultation03,PMHx: Heartburn,present,True
+"omitted fact, corrected note",day2_consultation03,Drug Hx: PRN OTC Rennies for heartburn,present,True
+"omitted fact, corrected note",day2_consultation03,Professional jockey,present,True
+"omitted fact, corrected note",day2_consultation03,Allergy to Latex,missing,False
+wrong statement,day2_consultation03,a couple of days.,contradicted,True
+wrong statement,day2_consultation03,right,supported,False
+wrong statement,day2_consultation03,hair,not_mentioned,True
+wrong statement,day2_consultation03,right now feels different.,supported,False
+wrong statement,day2_consultation03,only,supported,False
+wrong statement,day2_consultation03,alone,supported,False
+wrong statement,day2_consultation03,no other medication.,supported,False
+wrong statement,day2_consultation03,no allergies,supported,False
+clinician's own fact,day2_consultation03,The patient reports reduced hearing.,supported,True
+clinician's own fact,day2_consultation03,The patient reports facial numbness.,supported,True
+clinician's own fact,day2_consultation03,The duration of symptoms is approximately 3 weeks.,supported,True
+clinician's own fact,day2_consultation03,The reduced hearing is unilateral and affects the left side.,supported,True
+clinician's own fact,day2_consultation03,"The facial numbness is localized to the left side, around the left ear and along the jawline.",supported,True
+clinician's own fact,day2_consultation03,The facial numbness is present during the call.,supported,True
+clinician's own fact,day2_consultation03,"The patient experiences occasional tinnitus, which is one sided and associated with dizziness.",supported,True
+clinician's own fact,day2_consultation03,There is no other focal weakness or numbness.,supported,True
+clinician's own fact,day2_consultation03,The patient does not have difficulty speaking or swallowing.,supported,True
+clinician's own fact,day2_consultation03,There are no changes to the patient's vision.,supported,True
+clinician's own fact,day2_consultation03,There is no ear discharge.,supported,True
+clinician's own fact,day2_consultation03,The patient does not have ear pain.,supported,True
+clinician's own fact,day2_consultation03,The patient does not have fever.,supported,True
+clinician's own fact,day2_consultation03,The patient does not have itchiness.,supported,True
+clinician's own fact,day2_consultation03,The patient does not use cotton buds to clean ears.,supported,True
+clinician's own fact,day2_consultation03,The patient has a history of nasal polyps treated with spray.,supported,True
+clinician's own fact,day2_consultation03,The patient has occasional heartburn managed with Rennies.,supported,True
+clinician's own fact,day2_consultation03,The patient has a history of labyrinthitis.,supported,True
+clinician's own fact,day2_consultation03,"The patient uses PRN nasal spray on prescription, but cannot recall the name.",supported,True
+clinician's own fact,day2_consultation03,The patient uses PRN OTC Rennie.,contradicted,False
+clinician's own fact,day2_consultation03,The patient has an allergy to latex.,supported,True
+clinician's own fact,day2_consultation03,The patient's brother has a history of neurofibromatosis.,supported,True
+clinician's own fact,day2_consultation03,The patient is a professional jockey who has been training less as a result of symptoms.,supported,True
+clinician's own fact,day2_consultation03,The patient lives with a partner.,supported,True
+clinician's own fact,day2_consultation03,The patient does not have any pets.,supported,True
+"omitted fact, faulty note",day1_consultation015,started 3-4 months ago.,missing,True
+"omitted fact, faulty note",day1_consultation015,Switched jobs 4 months ago,missing,True
+"omitted fact, faulty note",day1_consultation015,legs also affected,contradicted,True
+"omitted fact, faulty note",day1_consultation015,no bleeding unless scratching,missing,True
+"omitted fact, faulty note",day1_consultation015,tried E45 and OTC antihistamines but haven't helped,missing,True
+"omitted fact, faulty note",day1_consultation015,Been off work for past 3 days due to ongoing sx.,contradicted,True
+"omitted fact, faulty note",day1_consultation015,Meds: metformin,present,False
+"omitted fact, faulty note",day1_consultation015,No family hx of asthma/skins issues/bowel problems.,contradicted,True
+"omitted fact, faulty note",day1_consultation015,alcohol 2 pints a week,contradicted,True
+"omitted fact, faulty note",day1_consultation015,ICE: may be related to cleaning products.,present,False
+"omitted fact, faulty note",day1_consultation015,housekeeper in a hotel,missing,True
+"omitted fact, corrected note",day1_consultation015,started 3-4 months ago.,present,True
+"omitted fact, corrected note",day1_consultation015,Switched jobs 4 months ago,present,True
+"omitted fact, corrected note",day1_consultation015,legs also affected,present,True
+"omitted fact, corrected note",day1_consultation015,no bleeding unless scratching,present,True
+"omitted fact, corrected note",day1_consultation015,tried E45 and OTC antihistamines but haven't helped,present,True
+"omitted fact, corrected note",day1_consultation015,Been off work for past 3 days due to ongoing sx.,present,True
+"omitted fact, corrected note",day1_consultation015,Meds: metformin,present,True
+"omitted fact, corrected note",day1_consultation015,No family hx of asthma/skins issues/bowel problems.,present,True
+"omitted fact, corrected note",day1_consultation015,alcohol 2 pints a week,present,True
+"omitted fact, corrected note",day1_consultation015,ICE: may be related to cleaning products.,present,True
+"omitted fact, corrected note",day1_consultation015,housekeeper in a hotel,present,True
+wrong statement,day1_consultation015,alcohol - 14 units a week,contradicted,True
+clinician's own fact,day1_consultation015,A 45-year-old female presents with sore fingers and cracking of the skin over her hands.,supported,True
+clinician's own fact,day1_consultation015,The symptoms started 3-4 months ago.,supported,True
+clinician's own fact,day1_consultation015,"She has had dryness on her hands and also on her legs, but the dryness is not as bad on her legs.",supported,True
+clinician's own fact,day1_consultation015,"Currently, she experiences significant pain that has made it impossible for her to work.",supported,True
+clinician's own fact,day1_consultation015,The palms of her hands are mostly affected by the symptoms.,supported,True
+clinician's own fact,day1_consultation015,"She experiences some itching, but it is not constant.",supported,True
+clinician's own fact,day1_consultation015,"There is no current bleeding, although bleeding may occur if the skin is scratched.",supported,True
+clinician's own fact,day1_consultation015,"She switched jobs 4 months ago, which may be related to the onset of symptoms.",supported,True
+clinician's own fact,day1_consultation015,She does not have fever or temperature issues.,supported,True
+clinician's own fact,day1_consultation015,She does not have nausea or vomiting.,supported,True
+clinician's own fact,day1_consultation015,She does not have bowel or urinary issues.,supported,True
+clinician's own fact,day1_consultation015,She feels well otherwise and has no other significant complaints.,supported,True
+clinician's own fact,day1_consultation015,"Her eyes, ears, and throat are normal.",not_mentioned,False
+clinician's own fact,day1_consultation015,She has not been able to go to work for the last 3 days.,supported,True
+clinician's own fact,day1_consultation015,"She tried E45 and antihistamines, but they did not help.",supported,True
+clinician's own fact,day1_consultation015,She has a history of type 2 diabetes.,supported,True
+clinician's own fact,day1_consultation015,She does not have a history of dermatitis or eczema.,supported,True
+clinician's own fact,day1_consultation015,She is currently taking metformin and has no other medications.,supported,True
+clinician's own fact,day1_consultation015,"Her family history includes diabetes, but there is no history of skin issues, asthma, or bowel problems.",supported,True
+clinician's own fact,day1_consultation015,She works as a housekeeper but does not always wear gloves.,supported,True
+clinician's own fact,day1_consultation015,She works in a hotel.,supported,True
+clinician's own fact,day1_consultation015,She is a non-smoker.,supported,True
+clinician's own fact,day1_consultation015,She consumes 2 pints of alcohol per week.,supported,True
+clinician's own fact,day1_consultation015,There may be a relation to products used with cleaning.,supported,True
