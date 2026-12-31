@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Lip swelling after eating prawn soup",
+  "note": "Hx: lip swelling after eating prawn soup, normal vegetarian soup, no previous history of lip swelling. PMH: asthma, peanut allergy, taken salbutamol inhalers regularly, taken antihistamines for peanut allergy. Allergies: peanut. FH: history of severe allergic reaction. SH: no smoking, no alcohol. ICE: concerned about breathing difficulty, tight chest, dizziness. Imp: possible anaphylaxis. Plan: 1. Take antihistamines. 2. Return to hospital for injections and things like that. 3. Return if feeling unwell.",
+  "highlights": [
+    "Lip swelling after eating prawn soup",
+    "Possible anaphylaxis",
+    "Take antihistamines",
+    "Return to hospital",
+    "Return if feeling unwell"
+  ]
+}
+```

@@ -1,0 +1,32 @@
+- The patient is Maria Trebolazza.
+- The patient was born on 1st October 1999.
+- The patient's email address is trebolazza@email.com.
+- The patient is in a secure location.
+- The patient has lip swelling after eating prawn soup.
+- The patient has a normal vegetarian soup.
+- The patient has friends.
+The patient has swelling on the upper lip.
+The patient has difficulty breathing.
+The patient has a tight chest.
+The patient has never experienced lip swelling after eating food before.
+The patient has asthma.
+The patient has a peanut allergy.
+The patient has taken salbutamol inhalers regularly.
+The patient has taken antihistamines for the peanut allergy.
+The patient does not have any other inhalers.
+The patient does not have any other antihistamines.
+The patient does not have any other brown inhalers.
+The patient is Maria.
+The patient is 6 years old.
+The patient has a history of severe allergic reaction.
+The patient is dizzy.
+The patient does not have antihistamines with her.
+The doctor advised calling an ambulance.
+The patient is alone.
+The patient is not alone anymore.
+The doctor advised to ask the person who came if they have antihistamines.
+- The patient has antihistamines at home.
+- The patient's mother will call 999.
+- The patient will take antihistamines.
+- The patient will return to the hospital for injections and things like that.
+- The doctor advised returning if the patient feels unwell.
