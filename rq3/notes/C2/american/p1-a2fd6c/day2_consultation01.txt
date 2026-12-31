@@ -1,4 +1,1 @@
-```json
-{
-  "presenting_complaint": "Tinnitus",
-  "note": "hx: tinnitus triggered by a wide range of different things, no history of wax impacted in the ear, no use of cotton ball buds to clean ear, no chest pain, palpitations, heart beating fast, no dizziness, ear itchiness, muffled hearing, no feeling slightly sick, no ringing, no difficulty hearing, no ear pain, no ear discharge, no ear fullness, no ear pressure, no ear noise, no ear discomfort, no ear itchiness, no ear pain, no ear discharge, no ear fullness, no ear pressure, no ear noise, no ear discomfort, no ear itchiness, no ear pain, no ear discharge, no ear fullness, no ear pressure, no ear noise, no ear discomfort, no ear itch
+{"presenting_complaint": "Tinnitus", "note": "hx: tinnitus triggered by a wide range of different things, no history of wax impacted in the ear, no use of cotton ball buds to clean ear, no chest pain, palpitations, heart beating fast, no dizziness, ear itchiness, muffled hearing, no feeling slightly sick, no ringing, no difficulty hearing, no ear pain, no ear discharge, no ear fullness, no ear pressure, no ear noise, no ear discomfort, no ear itchiness,", "highlights": []}
