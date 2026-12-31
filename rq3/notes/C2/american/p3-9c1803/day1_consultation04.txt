@@ -1,14 +1,13 @@
 ```json
 {
-  "presenting_complaint": "Viral upper respiratory tract infection",
-  "note": "Hx: sore throat 2d, cough 4d, runny nose, congestion, cough, night sweats, fever, headaches, ear pain, nausea, vomiting, bowel movements, occasional smoking, occasional alcohol. PMH: type 2 diabetes, eczema. DH: regular paracetamol, ibuprofen. Allergies: NONE. FH: NONE. SH: accountant, living alone, socially with work. ICE: not getting better. Imp: viral illness. Plan: call back if symptoms worsen.",
+  "presenting_complaint": "Sore throat, runny nose, cough, difficulty swallowing",
+  "note": "Hx: Sore throat, runny nose, cough, difficulty swallowing, no white spots or redness at back of throat, runny nose clear, feeling unwell for 4 days, thinks colleague's sneezing and kids' kindergarten may have caused it. No headaches, no nausea, no funny rashes, no chest pain, no SOB, no joint pain, no muscle pain, no allergies, no other medical problems, no family history of high blood pressure, grandma has type 2 diabetes, great grandad had eczema. No high fever, no high temperature, no chest pain, breathing becoming more labored. ICE: concerned about worsening symptoms. Imp: likely viral infection. Plan: return if breathing becomes more labored or if high fever develops.",
   "highlights": [
-    "Viral upper respiratory tract infection",
-    "Sore throat 2 days",
-    "Cough 4 days",
-    "Runny nose",
-    "Fever",
-    "Not getting better"
+    "Sore throat, runny nose, cough",
+    "Feeling unwell for 4 days",
+    "Thinks colleague's sneezing and kids' kindergarten may have caused it",
+    "No high fever, no high temperature",
+    "Return if breathing becomes more labored or if high fever develops"
   ]
 }
 ```

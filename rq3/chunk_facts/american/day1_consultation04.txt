@@ -1,75 +1,49 @@
-sore throat
-runny nose
-cough
-painful swallowing
-duration of sore throat: 2 days
-duration of cough: 4 days
-history of colleague with runny nose
-duration of runny nose: unknown
-discharge from nose: clear
-no abnormal white spots or redness at the back of the throat
-congestion
-cough
-night sweats
-fever
-taking paracetamol and ibuprofen
-breathing difficulty on exertion
-no pain in chest
-Symptoms:
-- Headaches
-- Ear pain
-- Nausea
-- Vomiting
-- Bowel movements
-- Appetite
-- Rash
-- Duration of headaches: "every now and then"
-- History: "I've been drinking a lot more than the usual"
-- Medications: NONE
-- Allergies: NONE
-- Family and social history: NONE
-- Concerns: NONE
-- Impression: NONE
-- Plan: NONE
-general muscle pain
-joint pain
-diabetes
-type 2 diabetes
-exema
-living alone
-accountant
-sore throat
-runny nose
-bit of a dry cough
-bit of muscle pain
-weakness
-initial fever but now settled
-occasional smoking
-occasional alcohol
-socially with work
-viral illness
-viral upper respiratory tract infection
-flu
-lasts about 7 days
-regular paracetamol
-ibuprofen
-Symptoms:
-- High fever
-- Breathing becoming more labored
-- Chest pain
-Duration:
-- None mentioned
-History:
-- None mentioned
-Medications:
-- None mentioned
-Allergies:
-- None mentioned
-Family and social history:
-- None mentioned
-Concerns:
-- Not getting better
-Impression:
-- None mentioned
-Plan:
-- Call back if symptoms worsen
+The patient has a sore throat.
+The patient has a runny nose.
+The patient has a cough.
+The patient has difficulty swallowing.
+The patient does not have abnormal white spots or redness at the back of the throat.
+The patient's runny nose is clear.
+The patient has been feeling under the weather for the past four days.
+The patient thinks the sore throat started because of a colleague who was sneezing a lot.
+The patient thinks the colleague's kids might have caught something from kindergarten.
+The patient did not look at the back of the throat in the mirror.
+The patient has a runny nose.
+The patient has a cough.
+The patient has night sweats.
+The patient has a fever.
+The patient has difficulty breathing during exercise.
+The patient does not have pain in the chest.
+The patient does not have
+- The patient has headaches.
+- The patient does not have any problems with his eyesight.
+- The patient does not have any nausea or vomiting.
+- The patient's bowels are working.
+- The patient has been drinking more than usual.
+- The patient is eating less than usual.
+- The patient does not have any funny rashes.
+The patient has joint pain.
+The patient has muscle pain.
+The patient has no allergies.
+The patient has no other medical problems.
+The patient has no family history of high blood pressure.
+The patient's grandma has type 2 diabetes.
+The patient's great grandad had an eczema.
+The patient lives alone.
+The patient is an accountant.
+The patient is working.
+The patient has been feeling unwell for the last four days.
+The patient has a sore throat.
+The patient has a runny nose.
+The patient has a bit of a cough.
+The patient has muscle pain.
+The patient has weakness.
+The patient had an initial fever, but now it has settled.
+The patient does not have a high fever.
+The patient does not have a high temperature.
+The patient
+- The patient has a high fever.
+- The patient does not have chest pain.
+- The patient's breathing is becoming a bit more labored.
+- The doctor advised returning if the patient's breathing becomes more labored or if the patient has chest pain.
+- The doctor advised returning if the patient has a high fever.

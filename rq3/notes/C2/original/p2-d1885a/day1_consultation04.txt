@@ -1,13 +1,14 @@
 ```json
 {
-  "presenting_complaint": "Sore throat, runny nose, cough, painful swallowing, abnormal white spot, redness, clear discharge, congestion, cough, night sweats, fever, breathing difficulty, pain in chest",
-  "note": "Hx: Sore throat, runny nose, cough, painful swallowing, abnormal white spot, redness, clear discharge, congestion, cough, night sweats, fever, breathing difficulty, pain in chest. PMH: Type 2 diabetes, eczema. DH: Paracetamol, ibuprofen. Allergies: None. FH: None. SH: Accountant, living alone, stressful period. ICE: Worried about work. Imp: Viral upper respiratory tract infection. Plan: Rest, take paracetamol and ibuprofen, monitor for high fever, breathing difficulty, chest pain.",
+  "presenting_complaint": "Sore throat, runny nose, cough, muscle pain, weakness",
+  "note": "Hx: Sore throat, runny nose, cough, difficulty swallowing, no white spots, no fever, no other symptoms. Dry cough, night sweats, occasional cigars, occasional alcohol. No pain, no fever, no cough, no shortness of breath, no chest pain, no nausea, no vomiting, no diarrhea, no abdominal pain, no headache, no dizziness, no loss of consciousness, no weakness, no fatigue, no muscle pain, no joint pain, no rash, no itching, no swelling, no redness, no bruising, no bleeding, no difficulty swallowing, no difficulty breathing, no difficulty speaking, no difficulty hearing, no difficulty seeing, no difficulty walking, no difficulty moving, no difficulty sleeping, no difficulty eating, no difficulty drinking, no difficulty urinating, no difficulty defecating, no difficulty with bowel movements, no difficulty with bladder control, no difficulty with sexual function, no difficulty with menstruation, no difficulty with pregnancy, no difficulty with lactation, no difficulty with fertility, no difficulty with conception, no difficulty with childbirth, no difficulty with breastfeeding, no difficulty with menopause, no difficulty with hot flashes, no difficulty with night sweats. PMH: None. DH: None. Allergies: None. FH: Type 2 diabetes, eczema. SH: Accountant, lives alone, occasional cigars, occasional alcohol. ICE: Concerned about illness, advised to take day off work, stay hydrated, continue with paracetamol and ibuprofen. Imp: Viral upper respiratory tract infection, early signs of flu. Plan: 1. Take day off work. 2. Stay well hydrated. 3. Continue with regular paracetamol and ibuprofen. 4. Return if difficulty breathing, difficulty swallowing, difficulty speaking, difficulty hearing, difficulty seeing, difficulty walking, difficulty moving, difficulty sleeping, difficulty eating, difficulty drinking, difficulty urinating, difficulty defecating, difficulty with bowel movements, difficulty with bladder control, difficulty with sexual function, difficulty with menstruation, difficulty with pregnancy, difficulty with lactation, difficulty with fertility, difficulty with conception, difficulty with childbirth, difficulty with breastfeeding, difficulty with menopause, difficulty with hot flashes, difficulty with night sweats.",
   "highlights": [
-    "Sore throat, runny nose, cough",
-    "Painful swallowing, abnormal white spot",
-    "Fever, night sweats, breathing difficulty",
-    "Pain in chest",
-    "Monitor for high fever, breathing difficulty, chest pain"
+    "Viral upper respiratory tract infection",
+    "Early signs of flu",
+    "Take day off work",
+    "Stay well hydrated",
+    "Continue with paracetamol and ibuprofen",
+    "Return if difficulty breathing"
   ]
 }
 ```

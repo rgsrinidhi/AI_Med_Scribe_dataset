@@ -1,13 +1,4 @@
 ```json
 {
-  "presenting_complaint": "Viral upper respiratory tract infection",
-  "note": "Hx: Sore throat, runny nose, cough, painful swallowing, 4 days. PMH: Diabetes, eczema. DH: None. Allergies: None. FH: None. SH: Accountant, living alone, occasional cigars and alcohol. ICE: Not getting better. Imp: Viral illness. Plan: Call back if symptoms worsen.",
-  "highlights": [
-    "Viral upper respiratory tract infection",
-    "Sore throat, runny nose, cough",
-    "Diabetes, eczema",
-    "Occasional cigars and alcohol",
-    "Call back if symptoms worsen"
-  ]
-}
-```
+  "presenting_complaint": "Sore throat, runny nose, cough, difficulty swallowing",
+  "note": "Hx: sore throat, runny nose, cough, difficulty swallowing, no white spots or redness at back of throat, no fever, no other symptoms, feeling bad, tired, no coughing up blood, blocked nose, cough, night sweats, difficulty breathing on exertion, no chest pain, no breathing problems, no nausea, vomiting, no rashes, no eye problems, no ear discharge, no abdominal pain, no diarrhoea, no constipation, no problems with urination, drinking more, eating less, general muscle pain, joint pain, no headaches, no fever, no chest pain, no breathing problems, no allergies, no other medical problems, fit and well, feeling unwell for 40 days, occasional cigar smoking, occasional alcohol, no other symptoms, no other problems, no other concerns, no other expectations, no other issues, no other findings, no other observations, no other notes, no other advice, no other instructions, no other recommendations, no other suggestions, no other comments, no other discussions, no other considerations, no other thoughts, no other ideas, no other plans, no other actions, no other follow-ups, no other safety netting, no other concerns, no other worries, no other fears, no other anxieties, no other questions, no other answers, no other explanations, no other clarifications, no other discussions, no other consultations, no other appointments, no other referrals, no other investigations, no other tests, no other results, no other findings, no other observations, no other notes, no other advice, no other instructions, no other recommendations, no other suggestions, no other comments, no other discussions, no other considerations, no other thoughts, no other ideas, no other plans, no other actions, no other follow-ups, no other safety netting, no other concerns, no other worries, no other fears, no other anxieties, no other questions, no other answers, no other explanations, no other clarifications, no other discussions, no other consultations, no other appointments, no other referrals, no other investigations, no other tests, no other results, no other findings, no other observations, no other notes, no other advice, no other instructions, no other recommendations, no other suggestions, no

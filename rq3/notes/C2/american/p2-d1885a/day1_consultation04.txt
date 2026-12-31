@@ -1,13 +1,4 @@
 ```json
 {
-  "presenting_complaint": "Sore throat, runny nose, cough",
-  "note": "Hx: Sore throat 2d, cough 4d, colleague with runny nose, clear discharge, no white spots, congestion, cough, night sweats, fever, taking paracetamol and ibuprofen, breathing difficulty on exertion, no chest pain. Sx: Headaches, ear pain, nausea, vomiting, bowel movements, appetite, rash, muscle pain, joint pain, weakness, initial fever now settled. PMH: Diabetes type 2, eczema. DH: None. Allergies: None. FH: None. SH: Accountant, living alone, occasional smoking, occasional alcohol, socially with work. ICE: Not getting better. Imp: Viral upper respiratory tract infection. Plan: Call back if symptoms worsen.",
-  "highlights": [
-    "Sore throat 2 days",
-    "Cough 4 days",
-    "Fever",
-    "Breathing difficulty on exertion",
-    "Viral upper respiratory tract infection"
-  ]
-}
-```
+  "presenting_complaint": "Sore throat, runny nose, cough, difficulty swallowing",
+  "note": "SOB 4/7, cough, muscle pain, weakness, no high fever, no chest pain, no SOB at rest, no allergies, no FH of high BP, no other medical problems, no family history of high BP, no chest pain, no SOB at rest, no allergies, no FH of high BP, no other medical problems, no family history of high BP, no chest pain, no SOB at rest, no allergies, no FH of high BP, no other medical problems, no family history of

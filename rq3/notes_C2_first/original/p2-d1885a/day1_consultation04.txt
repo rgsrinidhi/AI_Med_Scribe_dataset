@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Sore throat, runny nose, cough, painful swallowing, abnormal white spot, redness, clear discharge, congestion, cough, night sweats, fever, breathing difficulty, pain in chest",
+  "note": "Hx: Sore throat, runny nose, cough, painful swallowing, abnormal white spot, redness, clear discharge, congestion, cough, night sweats, fever, breathing difficulty, pain in chest. PMH: Type 2 diabetes, eczema. DH: Paracetamol, ibuprofen. Allergies: None. FH: None. SH: Accountant, living alone, stressful period. ICE: Worried about work. Imp: Viral upper respiratory tract infection. Plan: Rest, take paracetamol and ibuprofen, monitor for high fever, breathing difficulty, chest pain.",
+  "highlights": [
+    "Sore throat, runny nose, cough",
+    "Painful swallowing, abnormal white spot",
+    "Fever, night sweats, breathing difficulty",
+    "Pain in chest",
+    "Monitor for high fever, breathing difficulty, chest pain"
+  ]
+}
+```

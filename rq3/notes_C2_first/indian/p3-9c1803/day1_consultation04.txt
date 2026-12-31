@@ -1,0 +1,13 @@
+```json
+{
+  "presenting_complaint": "Viral upper respiratory tract infection",
+  "note": "Hx: Sore throat, runny nose, cough, painful swallowing, 4 days. PMH: Diabetes, eczema. DH: None. Allergies: None. FH: None. SH: Accountant, living alone, occasional cigars and alcohol. ICE: Not getting better. Imp: Viral illness. Plan: Call back if symptoms worsen.",
+  "highlights": [
+    "Viral upper respiratory tract infection",
+    "Sore throat, runny nose, cough",
+    "Diabetes, eczema",
+    "Occasional cigars and alcohol",
+    "Not getting better"
+  ]
+}
+```

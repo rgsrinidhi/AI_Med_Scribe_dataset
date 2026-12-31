@@ -1,63 +1,129 @@
-sore throat
-runny nose
-cough
-painful swallowing
-abnormal white spot
-redness
-clear discharge
-congestion
-cough
-night sweats
-fever
-breathing difficulty
-pain in chest
-medications: paracetamol, ibuprofen
-duration: 3-4 days
-exertional dyspnea
-Headaches
-  General
-  Every now and then
-  No problems with eyesight
-  No difficulty with bright lights
-  No nausea or vomiting
-  Bowels working okay
-  Passing urine okay
-  Drinking a little bit more than usual
-  Eating a little bit less than usual
-  No funny rashes
-No, no.
-general muscle pain or aches, joint pain
-Yeah, that's sort of started in the past couple days.
-otherwise fine
-No, no
-Diabetes
-Type 2
-an eczema
-living alone
-accountant
-a little bit
-stressful period
-affecting mood
-sore throat
-runny nose
-bit of a dry cough
-bit of muscle pain
-weakness
-initial fever but now settled
-viral illness
-viral upper respiratory tract infection
-early signs of a flu
-lasts about 7 to 10 days
-getting better over time
-plenty of rest
-taking a day or two of work
-pushing fluids
-well hydrated
-regular paracetamol and ibuprofen
-things to look out for if not getting better
-high fever
-breathing becoming more labored
-chest pain
-Symptoms:
-- Denied: "I'm not feeling any pain"
-- Concerns: "I'm worried about my work"
+The patient has a sore throat.
+The patient has a runny nose.
+The patient has a cough.
+The patient has difficulty swallowing.
+The patient does not have any abnormal white spots or redness in the back of the throat.
+The patient does not have a fever.
+The patient does not have any other symptoms.
+The patient does not have any other medical conditions.
+The patient has a stuffy nose.
+The patient has a dry cough.
+The patient has night sweats.
+The patient has a fever.
+The patient has been taking paracetamol and ibuprofen.
+The patient does not have pain in the chest.
+The patient feels winded on exertion.
+The patient does not have any difficulty breathing.
+The patient has headaches.
+The patient does not have any pain in his ears.
+The patient does not have any difficulty with seeing bright lights.
+The patient does not have nausea or vomiting.
+The patient's bowels are working okay.
+The patient is passing urine okay.
+The patient has been drinking a little bit more than usual.
+The patient is eating a little bit less than usual.
+The patient does not have any funny rashes on his skin.
+The patient lives alone.
+The patient works as an accountant.
+The patient has been a bit slower at work.
+The patient has general muscle pain and aches.
+The patient has joint pain.
+The patient has no allergies.
+The patient has no medication.
+The patient has no other medical problems.
+The patient's grandma has type 2 diabetes.
+The patient's great grandad had an eczema.
+The patient is not stressed.
+The patient's mood is not affected by stress.
+The patient has a sore throat.
+The patient has a runny nose.
+The patient has a dry cough.
+The patient has muscle pain.
+The patient has weakness.
+The patient had an initial fever but now it has settled.
+The patient has a viral illness.
+The patient has a viral upper respiratory tract infection.
+The patient has early signs of a flu.
+The patient occasionally smokes cigars and things on company parties.
+The patient occasionally has alcohol socially with work.
+The doctor advised taking a day or two off work.
+The doctor advised pushing fluids.
+The doctor advised staying well hydrated.
+The doctor advised continuing with regular paracetamol and ibuprofen.
+The doctor advised returning if the patient has a high fever or if breathing is becoming more labored or if the patient has chest pain.
+The doctor advised returning if the patient is not better next week.
+- The patient has no pain.
+- The patient has no fever.
+- The patient has no cough.
+- The patient has no shortness of breath.
+- The patient has no chest pain.
+- The patient has no nausea.
+- The patient has no vomiting.
+- The patient has no diarrhea.
+- The patient has no abdominal pain.
+- The patient has no headache.
+- The patient has no dizziness.
+- The patient has no loss of consciousness.
+- The patient has no weakness.
+- The patient has no fatigue.
+- The patient has no muscle pain.
+- The patient has no joint pain.
+- The patient has no rash.
+- The patient has no itching.
+- The patient has no swelling.
+- The patient has no redness.
+- The patient has no bruising.
+- The patient has no bleeding.
+- The patient has no difficulty swallowing.
+- The patient has no difficulty breathing.
+- The patient has no difficulty speaking.
+- The patient has no difficulty hearing.
+- The patient has no difficulty seeing.
+- The patient has no difficulty walking.
+- The patient has no difficulty moving.
+- The patient has no difficulty sleeping.
+- The patient has no difficulty eating.
+- The patient has no difficulty drinking.
+- The patient has no difficulty urinating.
+- The patient has no difficulty defecating.
+- The patient has no difficulty with bowel movements.
+- The patient has no difficulty with bladder control.
+- The patient has no difficulty with sexual function.
+- The patient has no difficulty with menstruation.
+- The patient has no difficulty with pregnancy.
+- The patient has no difficulty with lactation.
+- The patient has no difficulty with fertility.
+- The patient has no difficulty with conception.
+- The patient has no difficulty with childbirth.
+- The patient has no difficulty with breastfeeding.
+- The patient has no difficulty with menopause.
+- The patient has no difficulty with hot flashes.
+- The patient has no difficulty with night sweats.
+- The doctor advised returning if the patient has difficulty breathing.
+- The doctor advised returning if the patient has difficulty swallowing.
+- The doctor advised returning if the patient has difficulty speaking.
+- The doctor advised returning if the patient has difficulty hearing.
+- The doctor advised returning if the patient has difficulty seeing.
+- The doctor advised returning if the patient has difficulty walking.
+- The doctor advised returning if the patient has difficulty moving.
+- The doctor advised returning if the patient has difficulty sleeping.
+- The doctor advised returning if the patient has difficulty eating.
+- The doctor advised returning if the patient has difficulty drinking.
+- The doctor advised returning if the patient has difficulty urinating.
+- The doctor advised returning if the patient has difficulty defecating.
+- The doctor advised returning if the patient has difficulty with bowel movements.
+- The doctor advised returning if the patient has difficulty with bladder control.
+- The doctor advised returning if the patient has difficulty with sexual function.
+- The doctor advised returning if the patient has difficulty with menstruation.
+- The doctor advised returning if the patient has difficulty with pregnancy.
+- The doctor advised returning if the patient has difficulty with lactation.
+- The doctor advised returning if the patient has difficulty with fertility.
+- The doctor advised returning if the patient has difficulty with conception.
+- The doctor advised returning if the patient has difficulty with childbirth.
+- The doctor advised returning if the patient has difficulty with breastfeeding.
+- The doctor advised returning if the patient has difficulty with menopause.
+- The doctor advised returning if the patient has difficulty with hot flashes.
+- The doctor advised returning if the patient has difficulty with night sweats.
+- The patient has no difficulty with urination.
+- The patient has no difficulty with defecation.
+- The patient has no difficulty with lact

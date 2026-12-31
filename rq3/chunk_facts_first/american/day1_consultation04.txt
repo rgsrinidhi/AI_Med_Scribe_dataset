@@ -1,0 +1,75 @@
+sore throat
+runny nose
+cough
+painful swallowing
+duration of sore throat: 2 days
+duration of cough: 4 days
+history of colleague with runny nose
+duration of runny nose: unknown
+discharge from nose: clear
+no abnormal white spots or redness at the back of the throat
+congestion
+cough
+night sweats
+fever
+taking paracetamol and ibuprofen
+breathing difficulty on exertion
+no pain in chest
+Symptoms:
+- Headaches
+- Ear pain
+- Nausea
+- Vomiting
+- Bowel movements
+- Appetite
+- Rash
+- Duration of headaches: "every now and then"
+- History: "I've been drinking a lot more than the usual"
+- Medications: NONE
+- Allergies: NONE
+- Family and social history: NONE
+- Concerns: NONE
+- Impression: NONE
+- Plan: NONE
+general muscle pain
+joint pain
+diabetes
+type 2 diabetes
+exema
+living alone
+accountant
+sore throat
+runny nose
+bit of a dry cough
+bit of muscle pain
+weakness
+initial fever but now settled
+occasional smoking
+occasional alcohol
+socially with work
+viral illness
+viral upper respiratory tract infection
+flu
+lasts about 7 days
+regular paracetamol
+ibuprofen
+Symptoms:
+- High fever
+- Breathing becoming more labored
+- Chest pain
+Duration:
+- None mentioned
+History:
+- None mentioned
+Medications:
+- None mentioned
+Allergies:
+- None mentioned
+Family and social history:
+- None mentioned
+Concerns:
+- Not getting better
+Impression:
+- None mentioned
+Plan:
+- Call back if symptoms worsen

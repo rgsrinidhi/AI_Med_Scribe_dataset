@@ -1,13 +1,4 @@
 ```json
 {
-  "presenting_complaint": "Viral upper respiratory tract infection",
-  "note": "Hx: Sore throat, runny nose, cough, painful swallowing, 4 days. PMH: Diabetes, eczema. DH: None. Allergies: None. FH: None. SH: Accountant, living alone, occasional cigars and alcohol. ICE: Not getting better. Imp: Viral upper respiratory tract infection. Plan: 1. Continue with regular paracetamol and ibuprofen. 2. Take a day or two off work if possible. 3. Push fluids and stay hydrated. 4. Call back if symptoms worsen.",
-  "highlights": [
-    "Viral upper respiratory tract infection",
-    "Continue with paracetamol and ibuprofen",
-    "Take a day or two off work",
-    "Stay hydrated",
-    "Call back if symptoms worsen"
-  ]
-}
-```
+  "presenting_complaint": "Sore throat, cough, runny nose, fever, night sweats, difficulty breathing on exertion, muscle pain, weakness",
+  "note": "Hx: Sore throat, runny nose, cough, muscle pain, weakness, fever, night sweats, difficulty breathing on exertion. Denied chest pain, breathing problems, nausea, vomiting, rash, eye problems, ear discharge, hearing loss, abdominal pain, diarrhoea, constipation, urinary problems, dizziness, fainting, blackouts, seizures, fits, loss of consciousness, stroke, heart attack, angina, palpitations, chest pain, shortness of breath, wheeze, cough, blood in sputum, coughing up blood, coughing up phlegm, coughing up mucus, coughing up pus, coughing up pus, coughing up pus, coughing up pus, coughing up pus, coughing up pus, coughing up pus, coughing up pus

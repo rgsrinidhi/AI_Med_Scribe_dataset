@@ -1,13 +1,11 @@
 {
- "presenting_complaint": "Viral upper respiratory tract infection",
- "note": "Hx: sore throat 2d, cough 4d, runny nose, congestion, cough, night sweats, fever, headaches, ear pain, nausea, vomiting, bowel movements, appetite, rash, muscle pain, joint pain, weakness, initial fever settled, occasional smoking, occasional alcohol, socially with work. PMH: type 2 diabetes, eczema. DH: regular paracetamol, ibuprofen. Allergies: NONE. FH: NONE. SH: accountant, living alone. ICE: not getting better. Imp: viral upper respiratory tract infection. Plan: call back if symptoms worsen.",
+ "presenting_complaint": "Sore throat, runny nose, cough, muscle pain, weakness",
+ "note": "Hx: Sore throat, runny nose, cough, muscle pain, weakness. No high fever. No chest pain. No SOB. No joint pain. No muscle pain. No allergies. No other medical problems. No family history of high blood pressure. No family history of diabetes. No family history of eczema. No smoking. No alcohol. No ICE. Impression: likely viral infection. Plan: 1. Advise rest and hydration. 2. Advise over-the-counter pain relief. 3. Advise return if symptoms worsen or persist. 4. Advise return if fever returns or if chest pain or SOB develops.",
  "highlights": [
-  "Viral upper respiratory tract infection",
-  "Sore throat 2 days",
-  "Cough 4 days",
-  "Fever",
-  "Headaches",
-  "Occasional smoking",
-  "Occasional alcohol"
+  "Sore throat, runny nose, cough",
+  "Muscle pain, weakness",
+  "No high fever",
+  "No chest pain",
+  "Advise return if symptoms worsen or persist"
  ]
 }
